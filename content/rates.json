@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T03:30:42Z",
+  "generatedAt": "2026-11-29T16:00:46Z",
   "note": "Machine-refreshable rates. `rbi` values are pulled by refresh_rbi.py; the small-savings values are entered by hand each quarter because the National Savings Institute site is not machine-readable from here.",
   "feeds": {
     "rbi": {
       "label": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/",
-      "fetchedAt": "2026-11-29T03:30:35Z",
+      "fetchedAt": "2026-11-29T16:00:40Z",
       "refreshable": true
     },
     "small-savings": {
@@ -1500,9 +1500,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118859": {
-      "value": "₹3,036.33",
+      "value": "₹3,036.91",
       "label": "NAV, direct plan",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-28",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -2052,9 +2052,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119568": {
-      "value": "₹464.88",
+      "value": "₹464.97",
       "label": "NAV, direct plan",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-28",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
