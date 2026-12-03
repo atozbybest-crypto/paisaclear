@@ -2868,3 +2868,16 @@ button, input, select { font: inherit; color: inherit; }
   .crosslink { align-items: flex-start; }
   .crosslink-cta { margin-left: 60px; }
 }
+
+/* gold: retail vs spot comparison */
+.us-card-highlight { border-color: var(--green); }
+.gold-compare { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-end; margin: 18px 0 26px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.gold-compare .field { min-width: 240px; }
+.gold-compare-out { flex: 1 1 320px; font-size: .85rem; line-height: 1.55; color: var(--ink-2); }
+.gold-compare-out p { margin: 0 0 6px; }
+
+/* gold: candle readout works on touch as well as hover */
+.gold-readout { margin: 10px 0 0; padding: 10px 12px; font-size: .82rem; line-height: 1.5; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); min-height: 42px; }
+.gold-readout strong { color: var(--ink); }
+.gold-chart svg g.is-active rect { stroke: var(--ink); stroke-width: 1.5; }
+.gold-chart svg { touch-action: pan-y; }

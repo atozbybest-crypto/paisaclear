@@ -80,7 +80,9 @@ def _candles(months: list[dict], count: int = 36) -> str:
         tip = (f"{_month(m['m'])} · open {_inr(o)} · high {_inr(hi)} · low {_inr(lo)} · "
                f"close {_inr(c)} · ${m['usd']['c']:,.0f}/oz @ {m['fx']:.2f}")
         parts.append(
-            f"<g><title>{tip}</title>"
+            f"<g data-x='{cx:.1f}' data-label='{_month(m['m'])}' data-o='{o:.0f}' data-h='{hi:.0f}' "
+            f"data-l='{lo:.0f}' data-c='{c:.0f}' data-usd='{m['usd']['c']:.0f}' data-fx='{m['fx']:.2f}'>"
+            f"<title>{tip}</title>"
             f"<line x1='{cx:.1f}' y1='{y_high:.1f}' x2='{cx:.1f}' y2='{y_low:.1f}' "
             f"stroke='{colour}' stroke-width='1.4'/>"
             f"<rect x='{cx - body_w / 2:.1f}' y='{body_top:.1f}' width='{body_w:.1f}' "
@@ -103,6 +105,7 @@ def _candles(months: list[dict], count: int = 36) -> str:
     <rect x="{pad_l}" y="{pad_t}" width="{plot_w}" height="{plot_h}" fill="#FBFAF5"/>
     {''.join(parts)}
   </svg>
+  <p class="gold-readout" id="gold-readout">Touch or hover a candle to see that month's prices.</p>
   <figcaption>
     Each candle is one month: the vertical line spans that month's high and low, the body spans the open and
     close. Green means the month closed higher than it opened. Rupees per 10 grams, computed from dollar gold
@@ -110,6 +113,59 @@ def _candles(months: list[dict], count: int = 36) -> str:
   </figcaption>
 </figure>
 """
+
+
+
+def _retail_script(spot: float) -> str:
+    """Small calculator comparing a jeweller's quote with today's spot value."""
+    return (
+        "<script>\n(function(){\n"
+        "var spot=" + f"{spot:.0f}" + ";\n"
+        "var input=document.getElementById('gc-retail');\n"
+        "var out=document.getElementById('gc-out');\n"
+        "if(!input||!out)return;\n"
+        "function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);"
+        "if(r)r=r.replace(/\\B(?=(\\d{2})+(?!\\d))/g,',');return '\u20b9'+(r?r+','+l:l);}\n"
+        "function render(){var retail=parseFloat(input.value)||0;"
+        "if(retail<=0){out.innerHTML='<p class=\'muted\'>Enter a quote to compare.</p>';return;}\n"
+        "var gap=(retail/spot-1)*100;var duty=spot*1.15*1.03;var extra=retail-duty;\n"
+        "out.innerHTML='<p><strong>'+gap.toFixed(1)+'% above spot.</strong> Today\u2019s spot value is '+"
+        "money(spot)+' per 10 g.</p><p class=\'muted\'>Import duty at 15% plus 3% GST would put a fair "
+        "retail quote near '+money(duty)+'. Your quote is '+money(Math.abs(extra))+"
+        "(extra>=0?' higher than that \u2014 the rest is likely making charges and margin.':' lower than "
+        "that, which is unusual for 24k.')+'</p>';}\n"
+        "input.addEventListener('input',render);render();\n"
+        "})();</script>"
+    )
+
+
+
+def _chart_script() -> str:
+    """Pointer and touch support for the candles: tap a bar, read its values."""
+    return (
+        "<script>\n(function(){\n"
+        "var svg=document.querySelector('.gold-chart svg');\n"
+        "var out=document.getElementById('gold-readout');\n"
+        "if(!svg||!out)return;\n"
+        "var bars=[].slice.call(svg.querySelectorAll('g[data-x]'));\n"
+        "if(!bars.length)return;\n"
+        "function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);"
+        "if(r)r=r.replace(/\\B(?=(\\d{2})+(?!\\d))/g,',');return '\u20b9'+(r?r+','+l:l);}\n"
+        "function show(bar){var d=bar.dataset;"
+        "out.innerHTML='<strong>'+d.label+'</strong> \u00b7 open '+money(d.o)+' \u00b7 high '+money(d.h)+"
+        "' \u00b7 low '+money(d.l)+' \u00b7 close '+money(d.c)+' <span class=\'muted\'>('+"
+        "'$'+d.usd+'/oz at '+d.fx+')</span>';"
+        "bars.forEach(function(b){b.classList.toggle('is-active',b===bar);});}\n"
+        "function nearest(clientX){var r=svg.getBoundingClientRect();"
+        "var x=(clientX-r.left)/r.width*svg.viewBox.baseVal.width;var best=bars[0],bd=1e9;"
+        "bars.forEach(function(b){var d=Math.abs(parseFloat(b.dataset.x)-x);if(d<bd){bd=d;best=b;}});"
+        "return best;}\n"
+        "svg.addEventListener('pointermove',function(e){show(nearest(e.clientX));});\n"
+        "svg.addEventListener('pointerdown',function(e){show(nearest(e.clientX));});\n"
+        "svg.addEventListener('touchstart',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});\n"
+        "svg.addEventListener('touchmove',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});\n"
+        "})();</script>"
+    )
 
 
 def page(data: dict) -> str:
@@ -165,10 +221,10 @@ def page(data: dict) -> str:
 <section class="section">
   <div class="shell">
     <div class="us-grid">
-      <div class="us-card">
-        <span class="us-name">Gold, per 10 grams</span>
+      <div class="us-card us-card-highlight">
+        <span class="us-name">Spot value, per 10 grams</span>
         <strong class="us-value">{_inr(per10g.get('value'))}</strong>
-        <span class="us-meta">reference conversion · {_when(per10g.get('asOf', ''))}</span>
+        <span class="us-meta">before import duty and GST · {_when(per10g.get('asOf', ''))}</span>
       </div>
       <div class="us-card">
         <span class="us-name">This month</span>
@@ -237,6 +293,26 @@ def page(data: dict) -> str:
       included; the current year is partial.
     </p>
 
+    <h2 class="guide-h2">Why a jeweller quotes more than this</h2>
+    <p class="guide-p">
+      The figure above is gold at the international price, converted at the exchange rate. A retail 24-karat
+      quote in India sits <strong>15–20% higher</strong>, and every rupee of that gap is accounted for:
+      the government's <strong>import duty</strong> on gold, <strong>3% GST</strong>, and the dealer's premium.
+    </p>
+    <p class="guide-p">
+      Put your own jeweller's quote in and see how it compares with today's spot value. If the gap is close to
+      the duty-plus-GST figure, you are being quoted a normal retail price. If it is much higher, the difference
+      is making charges and margin — worth knowing before you negotiate.
+    </p>
+
+    <div class="gold-compare">
+      <label class="field">
+        <span class="field-label">Jeweller's 24k quote, per 10 g</span>
+        <span class="field-input"><input id="gc-retail" type="number" min="0" step="100" value="131350"><span class="field-suffix">₹</span></span>
+      </label>
+      <div class="gold-compare-out" id="gc-out" aria-live="polite"></div>
+    </div>
+
     <h2 class="guide-h2">What moves the rupee price</h2>
     <p class="guide-p">
       Three things, and only one of them is "gold" in the abstract. The <strong>dollar price</strong> of the
@@ -278,4 +354,4 @@ def page(data: dict) -> str:
     </div>
   </div>
 </section>
-"""
+""" + _chart_script() + _retail_script(per10g.get("value", 0) or 0)
