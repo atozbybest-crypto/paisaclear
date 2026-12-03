@@ -116,58 +116,6 @@ def _candles(months: list[dict], count: int = 36) -> str:
 
 
 
-def _retail_script(spot: float) -> str:
-    """Small calculator comparing a jeweller's quote with today's spot value."""
-    return (
-        "<script>\n(function(){\n"
-        "var spot=" + f"{spot:.0f}" + ";\n"
-        "var input=document.getElementById('gc-retail');\n"
-        "var out=document.getElementById('gc-out');\n"
-        "if(!input||!out)return;\n"
-        "function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);"
-        "if(r)r=r.replace(/\\B(?=(\\d{2})+(?!\\d))/g,',');return '\u20b9'+(r?r+','+l:l);}\n"
-        "function render(){var retail=parseFloat(input.value)||0;"
-        "if(retail<=0){out.innerHTML='<p class=\'muted\'>Enter a quote to compare.</p>';return;}\n"
-        "var gap=(retail/spot-1)*100;var duty=spot*1.15*1.03;var extra=retail-duty;\n"
-        "out.innerHTML='<p><strong>'+gap.toFixed(1)+'% above spot.</strong> Today\u2019s spot value is '+"
-        "money(spot)+' per 10 g.</p><p class=\'muted\'>Import duty at 15% plus 3% GST would put a fair "
-        "retail quote near '+money(duty)+'. Your quote is '+money(Math.abs(extra))+"
-        "(extra>=0?' higher than that \u2014 the rest is likely making charges and margin.':' lower than "
-        "that, which is unusual for 24k.')+'</p>';}\n"
-        "input.addEventListener('input',render);render();\n"
-        "})();</script>"
-    )
-
-
-
-def _chart_script() -> str:
-    """Pointer and touch support for the candles: tap a bar, read its values."""
-    return (
-        "<script>\n(function(){\n"
-        "var svg=document.querySelector('.gold-chart svg');\n"
-        "var out=document.getElementById('gold-readout');\n"
-        "if(!svg||!out)return;\n"
-        "var bars=[].slice.call(svg.querySelectorAll('g[data-x]'));\n"
-        "if(!bars.length)return;\n"
-        "function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);"
-        "if(r)r=r.replace(/\\B(?=(\\d{2})+(?!\\d))/g,',');return '\u20b9'+(r?r+','+l:l);}\n"
-        "function show(bar){var d=bar.dataset;"
-        "out.innerHTML='<strong>'+d.label+'</strong> \u00b7 open '+money(d.o)+' \u00b7 high '+money(d.h)+"
-        "' \u00b7 low '+money(d.l)+' \u00b7 close '+money(d.c)+' <span class=\'muted\'>('+"
-        "'$'+d.usd+'/oz at '+d.fx+')</span>';"
-        "bars.forEach(function(b){b.classList.toggle('is-active',b===bar);});}\n"
-        "function nearest(clientX){var r=svg.getBoundingClientRect();"
-        "var x=(clientX-r.left)/r.width*svg.viewBox.baseVal.width;var best=bars[0],bd=1e9;"
-        "bars.forEach(function(b){var d=Math.abs(parseFloat(b.dataset.x)-x);if(d<bd){bd=d;best=b;}});"
-        "return best;}\n"
-        "svg.addEventListener('pointermove',function(e){show(nearest(e.clientX));});\n"
-        "svg.addEventListener('pointerdown',function(e){show(nearest(e.clientX));});\n"
-        "svg.addEventListener('touchstart',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});\n"
-        "svg.addEventListener('touchmove',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});\n"
-        "})();</script>"
-    )
-
-
 def page(data: dict) -> str:
     months = data.get("months", [])
     if not months:
@@ -305,7 +253,7 @@ def page(data: dict) -> str:
       is making charges and margin — worth knowing before you negotiate.
     </p>
 
-    <div class="gold-compare">
+    <div class="gold-compare" data-spot="{per10g.get('value', 0)}">
       <label class="field">
         <span class="field-label">Jeweller's 24k quote, per 10 g</span>
         <span class="field-input"><input id="gc-retail" type="number" min="0" step="100" value="131350"><span class="field-suffix">₹</span></span>
@@ -354,4 +302,4 @@ def page(data: dict) -> str:
     </div>
   </div>
 </section>
-""" + _chart_script() + _retail_script(per10g.get("value", 0) or 0)
+""" + '<script src="assets/js/gold.js" defer></script>'

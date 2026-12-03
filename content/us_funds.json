@@ -396,12 +396,12 @@
       "name": "Vanguard Total Bond Market Index Fund",
       "category": "Bonds",
       "kind": "Mutual fund",
-      "price": 9.31,
-      "asOf": "2026-12-01",
-      "c1": -4.71,
-      "c3": -1.39,
-      "c5": -3.61,
-      "yield": 3.85,
+      "price": 9.38,
+      "asOf": "2026-11-01",
+      "c1": -4.58,
+      "c3": -0.04,
+      "c5": -3.6,
+      "yield": 3.81,
       "points": 72
     },
     {
@@ -409,12 +409,12 @@
       "name": "Fidelity US Bond Index Fund",
       "category": "Bonds",
       "kind": "Mutual fund",
-      "price": 10.08,
-      "asOf": "2026-12-01",
-      "c1": -4.55,
-      "c3": -1.13,
-      "c5": -3.39,
-      "yield": 3.63,
+      "price": 10.16,
+      "asOf": "2026-11-01",
+      "c1": -4.33,
+      "c3": 0.26,
+      "c5": -3.34,
+      "yield": 3.58,
       "points": 72
     },
     {
@@ -423,12 +423,12 @@
       "category": "Money market",
       "kind": "Mutual fund",
       "price": 1.0,
-      "asOf": "2026-12-01",
+      "asOf": "2026-11-01",
       "c1": 0.0,
       "c3": 0.0,
       "c5": null,
       "yield": 0.0,
-      "points": 41
+      "points": 40
     },
     {
       "ticker": "VUSXX",
@@ -436,12 +436,12 @@
       "category": "Money market",
       "kind": "Mutual fund",
       "price": 1.0,
-      "asOf": "2026-12-01",
+      "asOf": "2026-11-01",
       "c1": 0.0,
       "c3": 0.0,
       "c5": null,
       "yield": 0.0,
-      "points": 41
+      "points": 40
     },
     {
       "ticker": "SCHD",

@@ -25,8 +25,8 @@
 <link rel="icon" href="assets/img/favicon-96.png" sizes="96x96" type="image/png">
 <link rel="icon" href="assets/img/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/styles.css?v=5ee725f8">
-<script src="assets/js/site.js?v=5ee725f8" defer></script>
+<link rel="stylesheet" href="assets/css/styles.css?v=b4a6ee63">
+<script src="assets/js/site.js?v=b4a6ee63" defer></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18529393816"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18529393816');gtag('config','G-4MM1NBFKCT');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5410211984862594" crossorigin="anonymous"></script>
 </head>
 <body class="">
@@ -181,7 +181,7 @@
       is making charges and margin — worth knowing before you negotiate.
     </p>
 
-    <div class="gold-compare">
+    <div class="gold-compare" data-spot="112766.0">
       <label class="field">
         <span class="field-label">Jeweller's 24k quote, per 10 g</span>
         <span class="field-input"><input id="gc-retail" type="number" min="0" step="100" value="131350"><span class="field-suffix">₹</span></span>
@@ -230,32 +230,7 @@
     </div>
   </div>
 </section>
-<script>
-(function(){
-var svg=document.querySelector('.gold-chart svg');
-var out=document.getElementById('gold-readout');
-if(!svg||!out)return;
-var bars=[].slice.call(svg.querySelectorAll('g[data-x]'));
-if(!bars.length)return;
-function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);if(r)r=r.replace(/\B(?=(\d{2})+(?!\d))/g,',');return '₹'+(r?r+','+l:l);}
-function show(bar){var d=bar.dataset;out.innerHTML='<strong>'+d.label+'</strong> · open '+money(d.o)+' · high '+money(d.h)+' · low '+money(d.l)+' · close '+money(d.c)+' <span class='muted'>('+'$'+d.usd+'/oz at '+d.fx+')</span>';bars.forEach(function(b){b.classList.toggle('is-active',b===bar);});}
-function nearest(clientX){var r=svg.getBoundingClientRect();var x=(clientX-r.left)/r.width*svg.viewBox.baseVal.width;var best=bars[0],bd=1e9;bars.forEach(function(b){var d=Math.abs(parseFloat(b.dataset.x)-x);if(d<bd){bd=d;best=b;}});return best;}
-svg.addEventListener('pointermove',function(e){show(nearest(e.clientX));});
-svg.addEventListener('pointerdown',function(e){show(nearest(e.clientX));});
-svg.addEventListener('touchstart',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});
-svg.addEventListener('touchmove',function(e){if(e.touches[0])show(nearest(e.touches[0].clientX));},{passive:true});
-})();</script><script>
-(function(){
-var spot=112766;
-var input=document.getElementById('gc-retail');
-var out=document.getElementById('gc-out');
-if(!input||!out)return;
-function money(v){var s=String(Math.round(v)),l=s.slice(-3),r=s.slice(0,-3);if(r)r=r.replace(/\B(?=(\d{2})+(?!\d))/g,',');return '₹'+(r?r+','+l:l);}
-function render(){var retail=parseFloat(input.value)||0;if(retail<=0){out.innerHTML='<p class='muted'>Enter a quote to compare.</p>';return;}
-var gap=(retail/spot-1)*100;var duty=spot*1.15*1.03;var extra=retail-duty;
-out.innerHTML='<p><strong>'+gap.toFixed(1)+'% above spot.</strong> Today’s spot value is '+money(spot)+' per 10 g.</p><p class='muted'>Import duty at 15% plus 3% GST would put a fair retail quote near '+money(duty)+'. Your quote is '+money(Math.abs(extra))+(extra>=0?' higher than that — the rest is likely making charges and margin.':' lower than that, which is unusual for 24k.')+'</p>';}
-input.addEventListener('input',render);render();
-})();</script>
+<script src="assets/js/gold.js" defer></script>
 </main>
 </div>
 
