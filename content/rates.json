@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T03:30:41Z",
+  "generatedAt": "2026-12-03T16:00:53Z",
   "note": "Machine-refreshable rates. `rbi` values are pulled by refresh_rbi.py; the small-savings values are entered by hand each quarter because the National Savings Institute site is not machine-readable from here.",
   "feeds": {
     "rbi": {
       "label": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/",
-      "fetchedAt": "2026-12-03T03:30:34Z",
+      "fetchedAt": "2026-12-03T16:00:46Z",
       "refreshable": true
     },
     "small-savings": {
@@ -190,7 +190,7 @@
     "tbill-91": {
       "value": "6.1081%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -200,7 +200,7 @@
     "tbill-182": {
       "value": "6.6413%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -210,7 +210,7 @@
     "tbill-364": {
       "value": "6.7450%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -220,7 +220,7 @@
     "gs-2029": {
       "value": "6.9268%",
       "label": "Market yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -230,7 +230,7 @@
     "gs-2031": {
       "value": "7.1515%",
       "label": "Market yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -240,7 +240,7 @@
     "gs-2036": {
       "value": "7.2840%",
       "label": "Market yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -250,7 +250,7 @@
     "gs-2041": {
       "value": "7.4812%",
       "label": "Market yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -260,7 +260,7 @@
     "gs-2056": {
       "value": "7.7846%",
       "label": "Market yield",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -1324,9 +1324,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119727": {
-      "value": "₹471.01",
+      "value": "₹468.43",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1340,9 +1340,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119835": {
-      "value": "₹429.05",
+      "value": "₹425.68",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1700,9 +1700,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120700": {
-      "value": "₹256.60",
+      "value": "₹254.96",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
