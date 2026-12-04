@@ -1,77 +1,237 @@
 {
-  "updatedAt": "2026-12-04T03:30+00:00",
+  "updatedAt": "2026-12-04T16:00+00:00",
   "items": [
     {
-      "title": "Mutual fund returns tracker: 10 equity funds that topped in November 2026; how they grew your money over 1, 3, 5 years",
-      "link": "https://www.livemint.com/money/personal-finance/mutual-fund-returns-tracker-10-equity-funds-that-topped-in-november-2026-how-they-grew-your-money-over-1-3-5-years-11796349709213.html",
-      "summary": "November 2026 saw the top equity mutual funds deliver returns ranging from 13.45% to 15.81%. While Invesco India Large &amp; Mid Cap Fund topped the monthly performance chart, here",
+      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "summary": "The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing Infrastructure an",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T19:20+00:00"
+    },
+    {
+      "title": "Auction of State Government Securities",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Te",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T19:15+00:00"
+    },
+    {
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+      "summary": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T19:10+00:00"
+    },
+    {
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under:",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T19:05+00:00"
+    },
+    {
+      "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+      "summary": "The rate of interest on Government of India Floating Rate Bond 2031 (FRB 2031) applicable for the half year December 07, 2026 to June 06, 2027 shall be 7.55 per cent per annum. It ",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T17:55+00:00"
+    },
+    {
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+      "summary": "In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemp",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T17:50+00:00"
+    },
+    {
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+      "summary": "It is hereby notified for information of the public that in exercise of powers vested in it under sub section (1) of Section 35 A read with Section 56 of the Banking Regulation Act",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T17:45+00:00"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+      "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlem",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-04T17:30+00:00"
+    },
+    {
+      "title": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
+      "link": "https://www.livemint.com/money/personal-finance/edelweiss-altiva-sif-nfo-what-the-new-long-short-multi-asset-fund-offers-and-how-it-will-invest-your-money-11796389536215.html",
+      "summary": "The strategy is structured as an interval investment fund and comes with Direct and Regular Plans, each with a Growth option and an Income Distribution cum Capital Withdrawal (IDCW",
       "source": "Livemint",
       "section": "Money",
-      "published": "2026-12-04T03:14+00:00"
+      "published": "2026-12-04T15:51+00:00"
     },
     {
-      "title": "HDFC Life among 4 stocks closing below 200-DMA",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
-      "summary": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge’s technical scan. Trading below the 200-DMA is generally cons",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-04T03:11+00:00"
-    },
-    {
-      "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
-      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor ",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-04T02:42+00:00"
-    },
-    {
-      "title": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
-      "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-changing-inflation-index-impact-your-salary-hike-cpi-iw-da-and-fitment-factor-explained-11796344381477.html",
-      "summary": "The government is revising the CPI-IW base year to reflect changing household expenses. Find out how the changes could affect DA calculations, fitment factor and salary revision ex",
+      "title": "RBI MPC hikes rate by 50 bps: When will your home, car & personal loan EMIs increase? What borrowers should know",
+      "link": "https://www.livemint.com/money/personal-finance/rbi-mpc-hikes-rate-by-50-bps-when-will-your-home-car-personal-loan-emis-actually-increase-what-borrowers-should-11796395641912.html",
+      "summary": "The RBI’s 50 bps repo rate hike will affect borrowers differently. Repo-linked home loan rates could rise at the next reset, while MCLR-linked loans may see slower transmission. Fi",
       "source": "Livemint",
       "section": "Money",
-      "published": "2026-12-04T02:28+00:00"
+      "published": "2026-12-04T15:14+00:00"
     },
     {
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
-      "summary": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro ",
+      "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms",
+      "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public ",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-04T02:19+00:00"
+      "published": "2026-12-04T14:56+00:00"
     },
     {
-      "title": "Gold little changed ahead of US payrolls data",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
-      "summary": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the fo",
+      "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. S",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-04T02:06+00:00"
+      "published": "2026-12-04T14:31+00:00"
     },
     {
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
-      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude in",
+      "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
+      "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming su",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-04T02:03+00:00"
+      "published": "2026-12-04T14:29+00:00"
     },
     {
-      "title": "Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
+      "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED & fear portfolio after booking profits on Airtel's 80% rally. The portfolio maint",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-04T14:09+00:00"
+    },
+    {
+      "title": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
+      "link": "https://www.livemint.com/money/personal-finance/50-bps-rate-hike-not-enough-more-pain-ahead-how-should-investors-position-money-across-fds-bonds-and-mutual-funds-11796391531004.html",
+      "summary": "With the RBI raising the repo rate by 50 bps and another hike possible, should investors choose FDs, bonds or debt mutual funds? Experts explain how to balance short- and long-dura",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T14:00+00:00"
+    },
+    {
+      "title": "RBI repo rate hike: Will your home loan EMI increase? Check lowest expected rates of top 10 lenders",
+      "link": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-will-your-home-loan-emi-increase-check-lowest-expected-rates-of-top-10-lenders-11796389434086.html",
+      "summary": "The RBI's 50-basis-point rate increase could raise monthly instalments for floating-rate borrowers as lenders pass on higher borrowing costs.",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T13:59+00:00"
+    },
+    {
+      "title": "Nasdaq tumbles 500 pts, S&P drops 1% as Nvidia, OpenAI fuel fresh AI jitters: Stock Market Live Updates",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
       "summary": "",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-04T01:48+00:00"
+      "published": "2026-12-04T13:26+00:00"
     },
     {
-      "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
-      "summary": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and ",
+      "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
+      "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity ",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-04T01:03+00:00"
+      "published": "2026-12-04T13:10+00:00"
+    },
+    {
+      "title": "Geojit Financial Services launches digital account opening facility for NRIs",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
+      "summary": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant coun",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-04T13:03+00:00"
+    },
+    {
+      "title": "Why are gold loan lenders issuing auction notices? What went wrong and how borrowers risk losing pledged jewellery",
+      "link": "https://www.livemint.com/money/personal-finance/why-are-gold-loan-lenders-issuing-auction-notices-what-went-wrong-and-how-borrowers-risk-losing-pledged-jewellery-11796388404164.html",
+      "summary": "Falling gold prices have pushed some gold loan accounts beyond permissible LTV limits, prompting lenders to demand repayments and issue auction notices. Here's why borrowers face j",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T13:03+00:00"
+    },
+    {
+      "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
+      "summary": "Puravankara Ltd plans to launch a new luxury residential project named Purva Horizon in Bengaluru soon. The project is expected to generate an estimated revenue of Rs 650 crore upo",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-04T13:01+00:00"
+    },
+    {
+      "title": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
+      "link": "https://www.livemint.com/money/personal-finance/rbi-allows-nris-and-ocis-to-invest-in-corporate-bonds-without-limits-what-overseas-indian-investors-should-know-11796383761924.html",
+      "summary": "The move gives overseas Indians access to a wider range of Indian debt investments beyond government securities, offering another avenue to diversify their portfolios.",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T11:36+00:00"
+    },
+    {
+      "title": "Co-operative society refuses to release ₹10 lakh FD over land dispute: What Bengaluru consumer panel ordered",
+      "link": "https://www.livemint.com/money/cooperative-society-refuses-to-release-10-lakh-fd-over-land-dispute-what-bengaluru-consumer-panel-ordered-11796377787200.html",
+      "summary": "A Bengaluru consumer commission ordered Swastik Pragathi Multipurpose Souharda Co-operative Ltd to return Lakshmi’s matured ₹10 lakh fixed deposit with 12% annual interest, plus ₹6",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T11:04+00:00"
+    },
+    {
+      "title": "Gold prices fall nearly 29% from January peak: What happens to your pledged jewellery and gold loan if values decline?",
+      "link": "https://www.livemint.com/money/personal-finance/gold-prices-fall-nearly-29-from-january-peak-what-happens-to-your-pledged-jewellery-and-gold-loan-if-values-decline-11796378243729.html",
+      "summary": "Gold prices have fallen nearly 29% from their January peak, putting pressure on borrowers who have pledged jewellery for loans. Here's how falling collateral values affect LTV rati",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-04T10:37+00:00"
+    },
+    {
+      "title": "Pernod Ricard accuses India of breaching UK trade pact as Britain criticises Scotch tariffs",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms",
+      "summary": "Pernod Ricard has raised concerns over tariffs imposed on bulk Scotch whisky by India, arguing this violated a trade agreement. The company claims India has seized shipments of Sco",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-04T09:58+00:00"
+    },
+    {
+      "title": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-04T07:48+00:00"
+    },
+    {
+      "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-04T06:49+00:00"
+    },
+    {
+      "title": "RBI raises repo rate by 50 bps to 6%, retains calibrated tightening stance amid global uncertainties",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-04T04:51+00:00"
+    },
+    {
+      "title": "LIVE | RBI Governor Sanjay Malhotra delivers monetary Policy statement",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/live-rbi-governor-sanjay-malhotra-delivers-monetary-policy-statement/videoshow/136440312.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-04T04:31+00:00"
     },
     {
       "title": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
@@ -90,172 +250,12 @@
       "published": "2026-12-03T19:16+00:00"
     },
     {
-      "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
-      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Friday, December 04, 2026, as under:",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T19:05+00:00"
-    },
-    {
-      "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
-      "summary": "The Reserve bank of India had issued the draft ‘Guidance on Regulatory Principles for Model Risk Management’ on June 24, 2026 , inviting feedback from stakeholders until July 24, 2",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T18:55+00:00"
-    },
-    {
-      "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
-      "summary": "The Reserve Bank of India had issued Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 on November 28, 2025 . Chapter II of these Guidelines contained the norms ",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T18:35+00:00"
-    },
-    {
-      "title": "Large-cap mutual funds top equity categories in Nov 2026: Mirae Asset, DSP lead the top 10 funds ranking, see full list",
-      "link": "https://www.livemint.com/money/personal-finance/largecap-mutual-funds-top-equity-categories-in-nov-2026-mirae-asset-dsp-lead-the-top-10-funds-ranking-see-full-list-11796316259286.html",
-      "summary": "Large-cap mutual funds emerged as the best-performing diversified equity category in November 2026, with an average return of 12.33%. Mirae Asset, DSP and Canara Robeco led the ran",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T18:12+00:00"
-    },
-    {
-      "title": "₹15,000 monthly SIP with 10% annual step-up: How investors can build a ₹1 crore corpus through disciplined investing",
-      "link": "https://www.livemint.com/money/personal-finance/15000-monthly-sip-with-10-annual-step-up-how-investors-can-build-a-1-crore-corpus-through-disciplined-investing-11796311742472.html",
-      "summary": "A ₹15,000 monthly SIP with a 10% annual step-up could grow to around ₹1.08 crore in 14 years, assuming 12% annual returns. Here’s how much you need to invest and how compounding ca",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T17:12+00:00"
-    },
-    {
-      "title": "Audi damage claim: Ahmedabad panel orders insurer to pay ₹30,031 plus 8% interest; here's what happened",
-      "link": "https://www.livemint.com/money/personal-finance/audi-damage-claim-ahmedabad-panel-orders-insurer-to-pay-30-031-plus-8-interest-heres-what-happened-11796313341361.html",
-      "summary": "An Ahmedabad consumer commission ordered Reliance General Insurance to pay Audi Q3 owner Hemang Barot ₹30,031 for repairs, with 8% interest, plus ₹4,000 for distress and legal expe",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T16:32+00:00"
-    },
-    {
-      "title": "Gold loan borrowers: Why are banks auctioning pledged jewellery after gold prices fall, and what can you do to avoid it?",
-      "link": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-why-are-banks-auctioning-pledged-jewellery-after-gold-prices-fall-and-what-can-you-do-to-avoid-it-11796309802793.html",
-      "summary": "Public auction notices have brought attention to rising stress in the gold loan market. Falling gold prices, high borrowing and RBI's LTV requirements are putting pressure on borro",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T16:06+00:00"
-    },
-    {
-      "title": "Mapping the Market: Goldman shares ready to rebound",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
-      "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-03T15:15+00:00"
-    },
-    {
-      "title": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "link": "https://www.livemint.com/money/personal-finance/rbi-policy-meeting-tomorrow-what-lies-ahead-for-interest-rates-bond-yields-and-debt-mutual-fund-investors-11796308982543.html",
-      "summary": "Vaibhav Porwal of Dezerv expects the RBI to raise the repo rate by 25 bps to 5.75% on December 4. Bond markets have priced in the move, but a sharper hike could push yields higher.",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T15:04+00:00"
-    },
-    {
-      "title": "JioBlackRock Advantage World Equity Fund through GIFT City: How it works, minimum investment and more",
-      "link": "https://www.livemint.com/money/personal-finance/jioblackrock-advantage-world-equity-fund-through-gift-city-how-it-works-minimum-investment-and-more-11796307086973.html",
-      "summary": "JioBlackRock has launched the Advantage World Equity Fund through GIFT City, giving eligible investors access to developed-market equities via an actively managed BlackRock fund. T",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-03T14:56+00:00"
-    },
-    {
-      "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
-      "summary": "The Reserve Bank of India authorises Authorised Dealer Category-I banks (AD I banks) under the Foreign Exchange Management Act, 1999 (FEMA), to facilitate cross-border and foreign ",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T12:15+00:00"
-    },
-    {
-      "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
-      "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 04, 2026 (Friday). As per the extant schem",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T11:35+00:00"
-    },
-    {
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 03, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109",
-      "summary": "Tenor 1-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 88,150 Amount allotted (in ₹ crore) 88,150 Cut off Rate (%) 5.51 Weighted Average Rate ",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T10:20+00:00"
-    },
-    {
       "title": "Prolonged El Nino may keep milk, pulses, eggs and meat inflation elevated in India: Report",
       "link": "https://economictimes.indiatimes.com/news/economy/agriculture/prolonged-el-nino-may-keep-milk-pulses-eggs-and-meat-inflation-elevated-in-india-report/articleshow/136412462.cms",
       "summary": "Prolonged El Nino conditions and weak agricultural output may lead to higher food inflation in India. Milk inflation is already accelerating due to rising production costs, despite",
       "source": "Economic Times",
       "section": "Economy",
       "published": "2026-12-03T09:58+00:00"
-    },
-    {
-      "title": "Money Market Operations as on December 02, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,78,876.62 5.51 0.65-7.50",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-03T09:00+00:00"
-    },
-    {
-      "title": "India, US hold fresh talks on bilateral trade pact as negotiators seek interim deal",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-hold-fresh-talks-on-bilateral-trade-pact-as-negotiators-seek-interim-deal/articleshow/136406132.cms",
-      "summary": "India and US officials engaged in discussions aimed at advancing negotiations for the Bilateral Trade Agreement. The discussions occurred during a three-day visit from November 30 ",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-03T07:02+00:00"
-    },
-    {
-      "title": "How a Scotch whisky dispute is clouding India's UK trade deal",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-uk-trade-pact-bulk-scotch-whisky-imports-162-percent-duty-pernod-diageo-dispute-how-a-scotch-whisky-dispute-is-clouding-indias-uk-trade-deal/articleshow/136403739.cms",
-      "summary": "India's inspection of bulk Scotch imports has disrupted the alcohol industry and raised concerns among whisky sellers. The India-UK trade agreement was meant to reduce tariffs on w",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-03T05:59+00:00"
-    },
-    {
-      "title": "India's services PMI hits 5-month high in November as domestic and export demand rebound",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/indias-services-pmi-hits-5-month-high-in-november-as-domestic-and-export-demand-rebound-pmi-shows/articleshow/136402572.cms",
-      "summary": "In November, India's services sector surged to a five-month peak as demand escalated, reflected by a Services Purchasing Managers' Index of 56.0. This indicates vibrant activity an",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-03T05:23+00:00"
-    },
-    {
-      "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
-      "summary": "Reserve Bank of India had framed a scheme effective April 1, 1999, requiring banks and notified All India Financial Institutions to report details of wilful defaulters. Representat",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-02T19:55+00:00"
-    },
-    {
-      "title": "Private capital formation rising on strong demand: CEA Anantha Nageswaran at ET India Ascends",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/private-capital-formation-rising-on-strong-demand-cea-anantha-nageswaran-at-et-india-ascends/articleshow/136389276.cms",
-      "summary": "India's economy demonstrates solid growth with rising private investment and improved export competitiveness. Structural reforms initiated in recent years are starting to produce p",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-02T19:17+00:00"
-    },
-    {
-      "title": "India's next big growth cycle could bring Rs 155 lakh crore in investments by 2031: Crisil",
-      "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-next-big-growth-cycle-could-bring-rs-155-lakh-crore-in-investments-by-2031-crisil/articleshow/136389202.cms",
-      "summary": "India is projected to experience a major investment cycle from 2026 to 2031, with capital expenditure projected to reach Rs 145-155 lakh crore. This growth will be propelled by int",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-02T19:16+00:00"
     }
   ]
 }
