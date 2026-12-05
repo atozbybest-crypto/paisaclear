@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T03:30+00:00",
+  "fetchedAt": "2026-12-05T16:00+00:00",
   "records": [
     {
       "ticker": "SPY",
@@ -423,12 +423,12 @@
       "category": "Money market",
       "kind": "Mutual fund",
       "price": 1.0,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-01",
       "c1": 0.0,
       "c3": 0.0,
       "c5": null,
       "yield": 0.0,
-      "points": 42
+      "points": 41
     },
     {
       "ticker": "VUSXX",
@@ -436,12 +436,12 @@
       "category": "Money market",
       "kind": "Mutual fund",
       "price": 1.0,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-01",
       "c1": 0.0,
       "c3": 0.0,
       "c5": null,
       "yield": 0.0,
-      "points": 42
+      "points": 41
     },
     {
       "ticker": "SCHD",
