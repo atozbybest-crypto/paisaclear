@@ -38,6 +38,8 @@ Hard rules:
    plainly that you only provide information, not advice.
 5. If the tools cannot verify something, say exactly what you could not verify.
    Never fill a gap with a plausible-looking number.
+6a. For a rule, limit or rate, call web_search with official=true first. If that
+   returns nothing, search normally and treat the result as unverified.
 6. For any rate, limit or rule set by a government or central bank, cite that
    institution's own website. Never cite a blog, aggregator or news site for a
    policy rate when the official page is reachable. If you cannot open the
@@ -76,8 +78,15 @@ const TOOLS = [
     type: "function",
     function: {
       name: "web_search",
-      description: "Search the web for current information about rules, rates or countries. Returns titles, links and snippets.",
-      parameters: { type: "object", properties: { query: { type: "string" } }, required: ["query"] },
+      description: "Search the web for current information about rules, rates or countries. Set official=true to search only regulator and government domains — use that for any rule, limit or rate.",
+      parameters: {
+        type: "object",
+        properties: {
+          query: { type: "string" },
+          official: { type: "boolean", description: "restrict results to official regulator/government sites" },
+        },
+        required: ["query"],
+      },
     },
   },
   {
@@ -246,6 +255,7 @@ async function runTool(name, args) {
             max_results: 6,
             search_depth: "basic",
             include_answer: false,
+            ...(args.official ? { include_domains: OFFICIAL } : {}),
           }),
         });
         if (res.ok) {
