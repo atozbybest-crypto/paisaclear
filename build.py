@@ -444,6 +444,20 @@ def main() -> int:
                     og_image = "https://paisaclear.co.in/assets/img/og-cat-" + cat["slug"] + ".png"
         markup = markup.replace("https://paisaclear.co.in/assets/img/og-default.png", og_image)
         markup = markup.replace("<!--CANONICAL-->", canonical)
+
+        # Every local script gets a content hash. /assets/js/* is served
+        # immutable for a year, so an unversioned file can never be updated
+        # for a returning visitor.
+        try:
+            from builder.site import ASSET_VERSION as _asset_version
+        except Exception:
+            _asset_version = ""
+        if _asset_version:
+            markup = re.sub(
+                r'(src="(?!https?:)[^"]*assets/js/[^"?]+\.js)"',
+                r'\1?v=' + _asset_version + '"',
+                markup,
+            )
         if "<!--SIDEBAR-->" in markup:
             markup = markup.replace("<!--SIDEBAR-->", sidebar_for(rel))
         if _is_noindex(rel):
