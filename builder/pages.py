@@ -6,6 +6,7 @@ from typing import Any
 
 from urllib.parse import quote
 
+from . import atlas
 from .site import (
     CATEGORY_ACCENT,
     RISK_BAND_LABEL,
@@ -186,6 +187,8 @@ def home(ctx: dict) -> str:
       <span class="ms-chip is-on" aria-current="page">India</span>
       <a class="ms-chip" href="us-market.html">United States</a>
     </nav>
+
+    {atlas.home_tile()}
 
     <a class="crosslink" href="https://stockanalyzer.co.in/?utm_source=paisaclear&amp;utm_medium=home-tile&amp;utm_campaign=stock-analyzer"
        target="_blank" rel="noopener">

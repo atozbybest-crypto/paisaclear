@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 from builder import (answers, articles, articles2, articles_extra1, articles_extra2, articles_extra3, articles_extra4,
-                     articles_dividends, articles_long1, bbbp, calculator, calc_notes, checker, dividend_history, dividends, editorial, extra_guides, game, gold, guide_notes, health, finder, guides, income_tax, legal, loan, news, pages, plan_schemes, plans, plan, planner, privacy, ssy, start, us_funds, us_market, articles_us)  # noqa: E402
+                     atlas, articles_dividends, articles_long1, bbbp, calculator, calc_notes, checker, dividend_history, dividends, editorial, extra_guides, game, gold, guide_notes, health, finder, guides, income_tax, legal, loan, news, pages, plan_schemes, plans, plan, planner, privacy, ssy, start, us_funds, us_market, articles_us)  # noqa: E402
 import builder.site as site_mod  # noqa: E402
 from builder.site import ICONS, page  # noqa: E402
 
@@ -641,6 +641,14 @@ def main() -> int:
             body=us_funds.compare_page(_us_funds),
             active="us",
         ))
+
+    emit("atlas.html", page(
+        title="Paisa Atlas — money research, answered from the source",
+        description="Ask a money question about any country. Answers carry the date and the link behind every figure — from RBI, World Bank, central banks and official pages.",
+        body=atlas.page(),
+        active="",
+        scripts=["assets/js/atlas.js"],
+    ))
 
     _gold = load_json(CONTENT / "gold.json") if (CONTENT / "gold.json").exists() else {}
     emit("gold-price.html", page(
