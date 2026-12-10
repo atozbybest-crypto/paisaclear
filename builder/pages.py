@@ -188,8 +188,6 @@ def home(ctx: dict) -> str:
       <a class="ms-chip" href="us-market.html">United States</a>
     </nav>
 
-    {atlas.home_tile()}
-
     <a class="crosslink" href="https://stockanalyzer.co.in/?utm_source=paisaclear&amp;utm_medium=home-tile&amp;utm_campaign=stock-analyzer"
        target="_blank" rel="noopener">
       <span class="crosslink-icon" aria-hidden="true">

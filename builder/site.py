@@ -366,6 +366,7 @@ def page(
       {nav_link("browse.html", "All products", "browse")}
       {nav_link("compare.html", "Compare", "compare")}
       {nav_link("paisadiscover.html", "PaisaDiscover", "discover")}
+      {nav_link("atlas.html", "Paisa Atlas", "atlas")}
       {nav_link("answers.html", "Answers", "answers")}
       {nav_link("how-we-work.html", "How we work", "method")}
     </nav>

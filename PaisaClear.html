@@ -2948,6 +2948,26 @@ button, input, select { font: inherit; color: inherit; }
 .pro-label { font-size: .7rem; font-weight: 800; letter-spacing: .1em; color: var(--ink-2); display: inline-flex; align-items: center; }
 .pro-note { margin: 10px 0 0; font-size: .8rem; color: var(--ink-3); }
 
+/* Paisa Atlas in the primary navigation */
+.nav-link-atlas { display: inline-flex; align-items: center; gap: 6px; }
+.pro-badge-nav {
+  font-size: .48rem; padding: 2px 5px; letter-spacing: .1em;
+  animation: proBlink 1.6s ease-in-out infinite;
+}
+@media (max-width: 860px) {
+  .nav-link-atlas { justify-content: space-between; }
+}
+
+/* the PRO flag rides on the Atlas nav link itself */
+.primary-nav a[href$="atlas.html"]::after {
+  content: "PRO";
+  margin-left: 6px; padding: 2px 5px; border-radius: 999px;
+  font-size: .48rem; font-weight: 800; letter-spacing: .1em;
+  color: #fff; background: var(--green);
+  animation: proBlink 1.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) { .primary-nav a[href$="atlas.html"]::after { animation: none; } }
+
 </style>
 </head>
 <body>
