@@ -9,7 +9,7 @@ from __future__ import annotations
 from .site import esc
 
 
-def page(editor: dict, today: str) -> str:
+def page(editor: dict, today: str = "") -> str:
     name = editor.get("name") or "the editor"
     location = editor.get("location") or "India"
     started = editor.get("since") or "2026"
@@ -30,7 +30,9 @@ def page(editor: dict, today: str) -> str:
       PaisaClear is written and maintained by one person, {esc(name)}, based in {esc(location)}.
       There is no content team, no syndicated feed and no automated text generation on this site.
     </p>
-    <p class="page-meta">Last reviewed {esc(today)}</p>
+    <p class="page-meta">
+      Updated continuously — every data page carries the date its own figures were fetched.
+    </p>
   </div>
 </section>
 

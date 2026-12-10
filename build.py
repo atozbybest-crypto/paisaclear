@@ -219,6 +219,17 @@ def _product_description(product: dict, ctx: dict) -> str:
     return " ".join(b for b in bits if b)[:300]
 
 
+def _clip(text: str, limit: int = 158) -> str:
+    """Trim to a whole sentence or word inside the search-snippet limit."""
+    text = " ".join(str(text).split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(". ", 1)[0]
+    if len(cut) < limit * 0.6:
+        cut = text[:limit].rsplit(" ", 1)[0]
+    return cut.rstrip(" ,;:") + "."
+
+
 def _article_body(html: str, extra: str) -> str:
     """Append the long-form sections just before the closing source note."""
     if not extra:
@@ -676,7 +687,7 @@ def main() -> int:
                                   articles_dividends.LEDES[_sym], "15 November 2026"))
         emit(_slug + ".html", page(
             title=articles_dividends.TITLES[_sym] + " — PaisaClear",
-            description=articles_dividends.LEDES[_sym][:300],
+            description=_clip(articles_dividends.LEDES[_sym], 158),
             body=articles_dividends.article(_rec),
             active="",
         ))

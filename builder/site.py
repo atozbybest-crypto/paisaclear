@@ -298,12 +298,28 @@ def page(
         f'<script src="{base}{esc(path)}{vq}" defer></script>\n' for path in (scripts or [])
     )
 
+    # Keep the description inside the snippet limit, cutting on a word boundary.
+    description = " ".join(str(description).split())
+    if len(description) > 158:
+        cut = description[:158].rsplit(". ", 1)[0]
+        if len(cut) < 100:
+            cut = description[:158].rsplit(" ", 1)[0]
+        description = cut.rstrip(" ,;:") + "."
+
+    # Keep the <title> inside the search-snippet limit: callers pass "X — PaisaClear",
+    # and long page titles push the total past 70 characters.
+    page_title = title
+    if len(page_title) > 70 and page_title.endswith(" — PaisaClear"):
+        page_title = page_title[: -len(" — PaisaClear")]
+    if len(page_title) > 70:
+        page_title = page_title[:67].rstrip(" ,–—-") + "…"
+
     return f"""<!DOCTYPE html>
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
+<title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="{esc(title)}">
