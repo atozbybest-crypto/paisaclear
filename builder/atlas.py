@@ -18,7 +18,7 @@ def page() -> str:
       <label class="pro-toggle" title="Pro features are not active yet">
         <input type="checkbox" id="pro-toggle" role="switch" aria-labelledby="pro-label">
         <span class="pro-track" aria-hidden="true"><span class="pro-knob"></span></span>
-        <span class="pro-label" id="pro-label">PRO <span class="pro-badge pro-badge-sm">blinking</span></span>
+        <span class="pro-label" id="pro-label">PRO</span>
       </label>
     </div>
     <p class="pro-note" id="pro-note" hidden>

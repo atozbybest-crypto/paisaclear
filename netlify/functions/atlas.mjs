@@ -202,7 +202,10 @@ async function runTool(name, args) {
       try {
         const res = await fetch("https://api.tavily.com/search", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: {
+            "content-type": "application/json",
+            authorization: `Bearer ${process.env.TAVILY_API_KEY}`,
+          },
           body: JSON.stringify({
             api_key: process.env.TAVILY_API_KEY,
             query: args.query,
@@ -349,15 +352,27 @@ export default async (request) => {
     { role: "user", content: question },
   ];
   const used = [];
+  const touched = new Map(); // url -> domain, gathered from tool results
   let answer = "";
 
-  for (let round = 0; round < 4; round += 1) {
+  const MAX_ROUNDS = 6;
+  for (let round = 0; round < MAX_ROUNDS; round += 1) {
+    const lastRound = round === MAX_ROUNDS - 1;
     let response;
     try {
       response = await fetch(DEEPSEEK_URL, {
         method: "POST",
         headers: { "content-type": "application/json", authorization: `Bearer ${process.env.DEEPSEEK_API_KEY}` },
-        body: JSON.stringify({ model: MODEL, messages, tools: TOOLS, tool_choice: "auto", temperature: 0.2, max_tokens: 900 }),
+        body: JSON.stringify({
+          model: MODEL,
+          messages: lastRound
+            ? messages.concat([{ role: "user", content: "Answer now using only what the tools returned. Do not call more tools." }])
+            : messages,
+          tools: TOOLS,
+          tool_choice: lastRound ? "none" : "auto",
+          temperature: 0.2,
+          max_tokens: 1500,
+        }),
       });
     } catch (error) {
       return json({ error: "upstream", message: "The model is unreachable right now." }, 502);
@@ -385,6 +400,15 @@ export default async (request) => {
       let result;
       try { result = await runTool(call.function.name, args); }
       catch (error) { result = { error: String(error.message || error) }; }
+      try {
+        const record = (url) => {
+          if (!url || !/^https?:\/\//i.test(url) || touched.has(url)) return;
+          touched.set(url, new URL(url).hostname.replace(/^www\./, ""));
+        };
+        if (result?.url) record(result.url);
+        for (const item of result?.results || []) record(item.url);
+        if (result?.source && !/^https?:/i.test(result.source)) record(`https://${result.source}`);
+      } catch { /* source capture is best effort */ }
       messages.push({
         role: "tool",
         tool_call_id: call.id,
@@ -393,16 +417,41 @@ export default async (request) => {
     }
   }
 
+  if (!answer) {
+    try {
+      const retry = await fetch(DEEPSEEK_URL, {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${process.env.DEEPSEEK_API_KEY}` },
+        body: JSON.stringify({
+          model: MODEL,
+          messages: messages.concat([
+            { role: "user", content: "Write the best answer you can from the tool results above. Be explicit about what is missing." },
+          ]),
+          temperature: 0.2,
+          max_tokens: 1200,
+        }),
+      });
+      if (retry.ok) {
+        const payload = await retry.json();
+        answer = payload.choices?.[0]?.message?.content || "";
+      }
+    } catch { /* fall through to the message below */ }
+  }
   if (!answer) answer = "I couldn't complete that research in time. Try a narrower question.";
+  if (!/not advice/i.test(answer)) {
+    answer += "\n\nNot advice: this is information gathered from the sources above, not a recommendation. "
+           + "Verify current terms with the provider before acting.";
+  }
 
   const seen = new Set();
   const sources = [];
-  for (const match of answer.matchAll(/https?:\/\/[^\s)<>"']+/g)) {
-    const url = match[0].replace(/[.,;]+$/, "");
-    if (seen.has(url)) continue;
+  const add = (url) => {
+    if (!url || seen.has(url)) return;
     seen.add(url);
-    sources.push({ url, domain: new URL(url).hostname.replace(/^www\./, "") });
-  }
+    try { sources.push({ url, domain: new URL(url).hostname.replace(/^www\./, "") }); } catch { /* ignore */ }
+  };
+  for (const match of answer.matchAll(/https?:\/\/[^\s)<>"']+/g)) add(match[0].replace(/[.,;]+$/, ""));
+  for (const [url] of touched) add(url);
 
   const value = { answer, sources: sources.slice(0, 8), tools: [...new Set(used)] };
   if (cache.size < CACHE_MAX) cache.set(key, { value, expires: Date.now() + CACHE_TTL_MS });
