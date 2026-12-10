@@ -480,11 +480,21 @@ export default async (request) => {
   }
 
   const seen = new Set();
+  const seenHosts = new Set();
   const sources = [];
+  /* A source is listed only if the answer cites it, or it is an official domain.
+     Anything the model merely glanced at stays out of the Sources box. */
   const add = (url) => {
     if (!url || seen.has(url)) return;
+    let host;
+    try { host = new URL(url).hostname.replace(/^www\./, ""); } catch { return; }
+    if (matches(host, BLOCKED)) return;
+    const cited = answer.includes(host) || answer.includes(host.replace(/^www\./, ""));
+    if (!cited && rankHost(host) !== 0) return;
+    if (seenHosts.has(host)) return;
     seen.add(url);
-    try { sources.push({ url, domain: new URL(url).hostname.replace(/^www\./, "") }); } catch { /* ignore */ }
+    seenHosts.add(host);
+    sources.push({ url, domain: host });
   };
   for (const match of answer.matchAll(/https?:\/\/[^\s)<>"']+/g)) add(match[0].replace(/[.,;]+$/, ""));
   for (const [url] of touched) add(url);
