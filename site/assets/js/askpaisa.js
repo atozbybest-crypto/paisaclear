@@ -91,14 +91,45 @@
     el.log.scrollTop = el.log.scrollHeight;
   }
 
+  function apiAnswer(q) {
+    var placeholder = document.createElement("div");
+    placeholder.className = "ap-msg is-bot";
+    placeholder.innerHTML = "<span class='ap-thinking'></span> Checking official sources for that — 5 to 20 seconds.";
+    el.log.appendChild(placeholder);
+    el.log.scrollTop = el.log.scrollHeight;
+
+    fetch("/.netlify/functions/atlas", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ question: q })
+    }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (out) {
+        if (!out.ok) {
+          placeholder.innerHTML = esc(out.data.message || "Research is unavailable right now.") +
+            " Try asking about something on the site instead.";
+          return;
+        }
+        var html = esc(out.data.answer || "").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/\n{2,}/g, "</p><p>");
+        var sources = (out.data.sources || []).map(function (s) {
+          return "<a class='ap-open' href='" + esc(s.url) + "' target='_blank' rel='noopener noreferrer'>" +
+                 esc(s.domain) + " ↗</a>";
+        }).join("");
+        placeholder.innerHTML = "<p>" + html + "</p>" +
+          (sources ? "<div class='ap-more'><span>Sources</span>" + sources + "</div>" : "");
+        el.log.scrollTop = el.log.scrollHeight;
+      })
+      .catch(function () {
+        placeholder.innerHTML = "Could not reach the research service. Check your connection and try again.";
+      });
+  }
+
   function answer(q) {
     bubble(esc(q), "you");
     var results = search(q);
     if (!results.length) {
-      bubble("That is not covered on PaisaClear yet — and I only answer from what is on this site. " +
-        "Try <a href='" + base + "browse.html'>all products</a>, the " +
-        "<a href='" + base + "rates.html'>rates page</a>, or " +
-        "<a href='" + base + "rates.html'>" + "ask a different way</a>.", "bot");
+      bubble("Nothing on PaisaClear covers that yet — checking the official sources instead.", "bot");
+      apiAnswer(q);
       return;
     }
     var top = results[0];

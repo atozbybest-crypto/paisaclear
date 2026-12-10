@@ -1,12 +1,40 @@
-"""Paisa Atlas — the research assistant page."""
+"""Paisa Atlas — the planner.
+
+A profile in, a shortlist out. The page carries the form; the matching happens in
+a Netlify function so the scoring rules stay in one place and the catalogue is
+never trusted to the browser.
+"""
 
 from __future__ import annotations
 
-from .site import esc, icon
+from .site import icon
+
+GOALS = [
+    ("safety", "Keep the money safe"),
+    ("income", "Regular income"),
+    ("growth", "Grow it over time"),
+    ("tax", "Save tax"),
+    ("retirement", "Retirement"),
+    ("protection", "Protect my family"),
+    ("emergency", "Emergency fund"),
+]
+
+COUNTRIES = ["India", "United States", "United Kingdom", "UAE", "Canada",
+             "Australia", "Singapore", "Other"]
+
+
+def _options(pairs, selected=None) -> str:
+    out = []
+    for value, label in pairs:
+        mark = " selected" if value == selected else ""
+        out.append(f'<option value="{value}"{mark}>{label}</option>')
+    return "".join(out)
 
 
 def page() -> str:
-    return """
+    goal_options = _options([("any", "Not sure yet")] + GOALS, "any")
+    country_options = _options([(c, c) for c in COUNTRIES], "India")
+    return f"""
 <section class="page-head">
   <div class="shell">
     <nav class="crumbs" aria-label="Breadcrumb"><ol>
@@ -21,81 +49,136 @@ def page() -> str:
         <span class="pro-label" id="pro-label">PRO</span>
       </label>
     </div>
-    <p class="pro-note" id="pro-note" hidden>
-      PRO is not active yet — everything on this page is free, with a fair-use limit of 20 questions an hour.
-    </p>
     <p class="page-lede">
-      Ask a money question about any country. Paisa Atlas reads the source, does the arithmetic, and answers with
-      the date and the link behind every figure — so you can check it yourself.
+      Tell it who you are and what you are trying to do. It screens all
+      <strong>409 products on this site</strong> against your answers and shows what fits, with the reason for
+      each — then tells you what to check before you act.
     </p>
-
-    <div class="atlas-bar">
-      <form class="atlas-form" id="atlas-form" autocomplete="off">
-        <label class="visually-hidden" for="atlas-q">Your question</label>
-        <input id="atlas-q" name="q" type="text" maxlength="400" required
-               placeholder="e.g. How does the UK ISA compare with NPS for a UK resident?">
-        <button type="submit" class="btn-primary" id="atlas-ask">Research it</button>
-      </form>
-      <p class="atlas-hint">
-        Try: “India vs US 10-year government bond yields today” · “NRI in UAE — where does NPS stand” ·
-        “Inflation in Japan over the last five years”
-      </p>
-    </div>
+    <p class="pro-note" id="pro-note" hidden>
+      PRO is not active yet — everything on this page is free.
+    </p>
   </div>
 </section>
 
 <section class="section">
   <div class="shell">
-    <div id="atlas-status" class="atlas-status" role="status" aria-live="polite"></div>
-    <article id="atlas-answer" class="atlas-answer" hidden></article>
+    <form class="atlas-plan" id="plan-form">
+      <fieldset class="plan-set">
+        <legend>About you</legend>
+        <div class="plan-grid">
+          <label class="field"><span class="field-label">Age</span>
+            <span class="field-input"><input id="p-age" name="age" type="number" min="16" max="100" value="30" placeholder="optional"></span></label>
+          <label class="field"><span class="field-label">Gender</span>
+            <span class="field-input"><select id="p-gender" name="gender">
+              <option value="female">Female</option><option value="male">Male</option><option value="other">Other</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">Marital status</span>
+            <span class="field-input"><select id="p-marital" name="marital">
+              <option value="single">Single</option><option value="married">Married</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">Dependents</span>
+            <span class="field-input"><select id="p-dependents" name="dependents">
+              <option value="0">None</option><option value="1">1</option><option value="2" selected>2</option>
+              <option value="3">3</option><option value="4">4+</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">You live in</span>
+            <span class="field-input"><select id="p-country" name="country">{country_options}</select></span></label>
+          <label class="field"><span class="field-label">Annual income (₹)</span>
+            <span class="field-input"><input id="p-income" name="income" type="number" min="0" step="10000" value="1200000"></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="plan-set">
+        <legend>Your money</legend>
+        <div class="plan-grid">
+          <label class="field"><span class="field-label">You can set aside each month (₹)</span>
+            <span class="field-input"><input id="p-monthly" name="monthly" type="number" min="0" step="500" value="15000" placeholder="optional"></span></label>
+          <label class="field"><span class="field-label">Tax slab</span>
+            <span class="field-input"><select id="p-tax" name="tax">
+              <option value="0">No tax</option><option value="5">5%</option><option value="10">10%</option>
+              <option value="15">15%</option><option value="20">20%</option><option value="30" selected>30%</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">Health or life cover in place?</span>
+            <span class="field-input"><select id="p-cover" name="cover">
+              <option value="yes" selected>Yes</option><option value="no">No</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">Might you need this money early?</span>
+            <span class="field-input"><select id="p-liquidity" name="liquidity">
+              <option value="no" selected>No, I can leave it</option><option value="yes">Yes, keep it reachable</option>
+            </select></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="plan-set">
+        <legend>What it is for</legend>
+        <div class="plan-grid">
+          <label class="field"><span class="field-label">Main goal</span>
+            <span class="field-input"><select id="p-goal" name="goal">{goal_options}</select></span></label>
+          <label class="field"><span class="field-label">How long can it stay invested?</span>
+            <span class="field-input"><select id="p-horizon" name="horizon">
+              <option value="1">Under 1 year</option><option value="3">1–3 years</option>
+              <option value="5">3–5 years</option><option value="0" selected>Not sure</option><option value="10">5–10 years</option>
+              <option value="15">10–15 years</option><option value="20">15–20 years</option>
+              <option value="25">20+ years</option>
+            </select></span></label>
+          <label class="field"><span class="field-label">If it fell 20% in a year, you would…</span>
+            <span class="field-input"><select id="p-risk" name="risk">
+              <option value="low">Sell — I cannot take that</option>
+              <option value="moderate">Hold and wait</option>
+              <option value="any" selected>Not sure</option><option value="high">Buy more</option>
+            </select></span></label>
+        </div>
+      </fieldset>
+
+      <div class="plan-actions">
+        <button type="submit" class="btn-primary" id="plan-run">Show what fits</button>
+        <button type="button" class="btn-ghost" id="plan-reset">Reset</button>
+        <span class="plan-count muted">All answers optional · screens 409 products</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="plan-results-section" hidden>
+  <div class="shell">
+    <div id="plan-summary" class="atlas-answer"></div>
+    <h2 class="subhead" id="plan-heading">What fits your answers</h2>
+    <h3 class="guide-h3" id="plan-own-heading">From PaisaClear</h3>
+    <div id="plan-results" class="plan-results"></div>
+    <h3 class="guide-h3" id="plan-outside-heading">From the wider web</h3>
+    <div id="plan-outside" class="plan-results"></div>
+    <p class="guide-src" id="plan-outside-note"></p>
+    <p class="guide-src" id="plan-disclaimer"></p>
   </div>
 </section>
 
 <section class="section section-tint">
   <div class="shell shell-narrow">
-    <h2 class="subhead">What it actually does</h2>
+    <h2 class="subhead">How the matching works</h2>
     <p class="guide-p">
-      Four tools, chosen by the question: <strong>this site's catalogue</strong>, <strong>official statistics</strong>
-      (World Bank, central bank series, exchange rates), <strong>a live web search</strong>, and a page reader that
-      fetches the official document itself.
+      Ten rules, applied in code — not by a language model. Each product is scored on whether its
+      <strong>category</strong> suits your goal, its <strong>risk band</strong>, whether its <strong>lock-in fits
+      your horizon</strong>, whether its <strong>minimum</strong> is reachable on your monthly amount, its payout,
+      its tax treatment, and rules you must pass like the age floor on the Senior Citizens' Scheme.
     </p>
     <p class="guide-p">
-      The rule that decides whether an answer is worth reading: <strong>the model may not state a number it did
-      not receive from a tool.</strong> If a rate came from the RBI, the answer carries the RBI link and the date.
-      If it could not be verified, the answer says so instead of guessing.
+      The shortlist keeps variety: no more than three per category, two per provider, and one entry per product
+      family — so you see choices, not five tenures of the same deposit.
     </p>
 
-    <h2 class="guide-h2">What it will not do</h2>
+    <h2 class="guide-h2">What this is not</h2>
     <ul class="check-list">
-      <li>""" + icon("alert", "icon icon-sm") + """<span>It will not tell you what to buy. Ask “should I buy X” and it gives you the comparison, then says plainly that it does not give advice.</span></li>
-      <li>""" + icon("alert", "icon icon-sm") + """<span>It will not rank products or funds, and it takes no commission from anyone.</span></li>
-      <li>""" + icon("alert", "icon icon-sm") + """<span>It will not build a personal plan. Personalised investment advice is a regulated activity in India, and this is not that.</span></li>
+      <li>{icon("alert", "icon icon-sm")}<span>It is not a recommendation. These products match the criteria you entered; whether they suit your life is a judgement it cannot make.</span></li>
+      <li>{icon("alert", "icon icon-sm")}<span>It is not a registered investment adviser. PaisaClear earns nothing from any product listed here, and the order is the scoring, not a commission.</span></li>
+      <li>{icon("alert", "icon icon-sm")}<span>It does not predict returns. Every rate on a product page carries the date it applied.</span></li>
     </ul>
 
-    <h2 class="guide-h2">About PRO</h2>
+    <h2 class="guide-h2">Need a rule explained?</h2>
     <p class="guide-p">
-      Everything on this page is free and unlimited within a fair-use limit of 20 questions an hour. <strong>PRO</strong>
-      is a planned tier — saved questions, side-by-side country comparisons and an exportable report. Nothing is
-      charged today, and nothing is hidden behind it.
+      Use <strong>Ask Paisa</strong> — the chat at the bottom right of every page. It reads official sources and
+      answers with citations, so a product page never has to be taken on trust.
     </p>
   </div>
 </section>
-"""
 
-
-def home_tile() -> str:
-    """The homepage card that opens Paisa Atlas."""
-    return """
-    <a class="crosslink crosslink-atlas" href="atlas.html">
-      <span class="crosslink-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/>
-        </svg>
-      </span>
-      <span class="crosslink-body">
-        <span class="crosslink-title">Paisa Atlas <span class="pro-badge pro-badge-sm" aria-label="Pro coming soon">PRO</span></span>
-        <span class="crosslink-line">Ask a money question about any country — answered from the source, dated and linked.</span>
-      </span>
-      <span class="crosslink-cta">Ask anything →</span>
-    </a>
 """
