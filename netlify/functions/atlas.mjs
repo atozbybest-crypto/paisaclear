@@ -38,8 +38,12 @@ Hard rules:
    plainly that you only provide information, not advice.
 5. If the tools cannot verify something, say exactly what you could not verify.
    Never fill a gap with a plausible-looking number.
-6. Prefer official sources: central banks, finance ministries, regulators
-   (RBI, SEBI, AMFI, SEC, HMRC), World Bank, IMF, FRED.
+6. For any rate, limit or rule set by a government or central bank, cite that
+   institution's own website. Never cite a blog, aggregator or news site for a
+   policy rate when the official page is reachable. If you cannot open the
+   official page, say the figure is unverified rather than sourcing it from a
+   third party. Blogs and content farms are acceptable only for context, never
+   for a number.
 7. When a question needs a current rate or rule and search fails, fetch the
    official page directly. Domains that are reliable: rbi.org.in, amfiindia.com,
    sebi.gov.in, incometax.gov.in, npsindia.gov.in, irdai.gov.in, hmrc.gov.uk,
@@ -112,6 +116,36 @@ if (process.env.FRED_API_KEY) {
       parameters: { type: "object", properties: { series: { type: "string" } }, required: ["series"] },
     },
   });
+}
+
+
+/* Source policy. An official regulator outranks everything; social networks and
+   content farms are dropped outright rather than cited. */
+const OFFICIAL = [
+  "rbi.org.in", "sebi.gov.in", "amfiindia.com", "incometax.gov.in", "npsindia.gov.in",
+  "irdai.gov.in", "nseindia.com", "niftyindices.com", "bseindia.com", "paisaclear.co.in",
+  "gov.uk", "hmrc.gov.uk", "irs.gov", "federalreserve.gov", "fred.stlouisfed.org",
+  "treasury.gov", "sec.gov", "ssa.gov", "ecb.europa.eu", "europa.eu", "worldbank.org",
+  "imf.org", "oecd.org", "bis.org", "mas.gov.sg", "centralbank.ae", "boj.or.jp",
+  "rba.gov.au", "bankofcanada.ca", "ons.gov.uk", "bls.gov", "wikipedia.org",
+];
+
+const BLOCKED = [
+  "linkedin.com", "facebook.com", "instagram.com", "twitter.com", "x.com", "pinterest.com",
+  "tiktok.com", "youtube.com", "reddit.com", "quora.com", "medium.com", "substack.com",
+  "squawkdeck.com", "teamleaseregtech.com", "bhaskarenglish.in", "slideshare.net",
+];
+
+const hostOf = (url) => {
+  try { return new URL(url).hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; }
+};
+const matches = (host, list) => list.some((entry) => host === entry || host.endsWith(`.${entry}`));
+const rankHost = (host) => (matches(host, OFFICIAL) ? 0 : matches(host, BLOCKED) ? 2 : 1);
+
+function curate(results) {
+  return (results || [])
+    .filter((item) => !matches(hostOf(item.url || ""), BLOCKED))
+    .sort((a, b) => rankHost(hostOf(a.url)) - rankHost(hostOf(b.url)));
 }
 
 const stripTags = (html) =>
@@ -217,7 +251,7 @@ async function runTool(name, args) {
         if (res.ok) {
           const body = await res.json();
           const results = (body.results || []).map((r) => ({ title: r.title, url: r.url, snippet: r.content?.slice(0, 200) }));
-          if (results.length) return { results, source: "tavily" };
+          if (results.length) return { results: curate(results), source: "tavily" };
         }
       } catch { /* fall through to the free chain */ }
     }
@@ -243,7 +277,7 @@ async function runTool(name, args) {
         if (title.length < 3) continue;
         results.push({ title, url });
       }
-      if (results.length) return { results };
+      if (results.length) return { results: curate(results) };
     }
 
     const wiki = await get(
@@ -322,7 +356,7 @@ function limited(ip) {
   return record.count > LIMIT_PER_HOUR;
 }
 
-export { runTool };
+export { runTool, curate, rankHost };
 
 export default async (request) => {
   if (request.method !== "POST") return json({ error: "POST only" }, 405);
@@ -407,7 +441,9 @@ export default async (request) => {
         };
         if (result?.url) record(result.url);
         for (const item of result?.results || []) record(item.url);
-        if (result?.source && !/^https?:/i.test(result.source)) record(`https://${result.source}`);
+        if (result?.source && !/^https?:/i.test(result.source) && result.source.includes(".")) {
+          record(`https://${result.source}`);
+        }
       } catch { /* source capture is best effort */ }
       messages.push({
         role: "tool",
