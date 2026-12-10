@@ -366,7 +366,16 @@ def page(
       {nav_link("browse.html", "All products", "browse")}
       {nav_link("compare.html", "Compare", "compare")}
       {nav_link("paisadiscover.html", "PaisaDiscover", "discover")}
-      {nav_link("atlas.html", "Paisa Atlas", "atlas")}
+      <a class="nav-link nav-atlas" href="{base}atlas.html">
+        <span class="atlas-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="12" r="8"/><path d="M3 12h16"/><path d="M11 4a13 13 0 0 1 0 16a13 13 0 0 1 0-16z"/>
+            <path d="M14 16l3.4-3.4L21 16"/><path d="M17.4 12.6V8"/>
+          </svg>
+        </span>
+        <span class="atlas-word">Paisa-Atlas</span>
+        <span class="atlas-pro">PRO</span>
+      </a>
       {nav_link("answers.html", "Answers", "answers")}
       {nav_link("how-we-work.html", "How we work", "method")}
     </nav>

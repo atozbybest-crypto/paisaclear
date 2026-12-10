@@ -52,7 +52,11 @@ Hard rules:
    gov.uk, irs.gov, ssa.gov, federalreserve.gov, ecb.europa.eu, mas.gov.sg,
    centralbank.ae, worldbank.org, imf.org, fred.stlouisfed.org, nseindia.com.
 8. Be brief. Three to six short paragraphs, or a compact table. No filler.
-9. End with one line starting "Not advice:" stating that this is information,
+9. Before you say a rule cannot be verified, open the most promising official
+   page you saw in the results. Only report a gap after actually fetching it and
+   finding nothing. Never stop at a 404 on a guessed URL when another official
+   URL was listed.
+10. End with one line starting "Not advice:" stating that this is information,
    not a recommendation, and that the reader should verify with the provider.`;
 
 /* ---------------- tools ---------------- */
@@ -500,7 +504,7 @@ export default async (request) => {
     try { host = new URL(url).hostname.replace(/^www\./, ""); } catch { return; }
     if (matches(host, BLOCKED)) return;
     const cited = answer.includes(host) || answer.includes(host.replace(/^www\./, ""));
-    if (!cited && rankHost(host) !== 0) return;
+    if (!cited) return;
     if (seenHosts.has(host)) return;
     seen.add(url);
     seenHosts.add(host);
@@ -508,6 +512,13 @@ export default async (request) => {
   };
   for (const match of answer.matchAll(/https?:\/\/[^\s)<>"']+/g)) add(match[0].replace(/[.,;]+$/, ""));
   for (const [url] of touched) add(url);
+  /* nothing cited? fall back to the best few pages actually opened. */
+  if (!sources.length) {
+    for (const [url, host] of touched) {
+      if (sources.length >= 4) break;
+      if (rankHost(host) === 0 && !matches(host, BLOCKED)) sources.push({ url, domain: host });
+    }
+  }
 
   const value = { answer, sources: sources.slice(0, 8), tools: [...new Set(used)] };
   if (cache.size < CACHE_MAX) cache.set(key, { value, expires: Date.now() + CACHE_TTL_MS });
