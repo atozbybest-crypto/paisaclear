@@ -1,21 +1,301 @@
 {
-  "updatedAt": "2026-12-10T03:30+00:00",
+  "updatedAt": "2026-12-11T03:30+00:00",
   "items": [
     {
-      "title": "SGB 2019-20 Series VII gold bond: RBI fixes 10 December premature redemption date; investors to earn up to 244% returns",
-      "link": "https://www.livemint.com/money/personal-finance/sgb-2019-20-series-vii-gold-bond-rbi-fixes-10-december-premature-redemption-date-investors-to-earn-up-to-244-returns-11796869081856.html",
-      "summary": "Sovereign Gold Bond: RBI has scheduled the premature redemption of SGB 2019-20 Series VII for today, 10 December. Investors stand to gain up to 244% in capital appreciation, exclud",
+      "title": "Failed to deposit monthly PF amount? EPFO launches Non-Compliance Alert Response portal for employers to explain delays",
+      "link": "https://www.livemint.com/money/personal-finance/failed-to-deposit-monthly-pf-amount-epfo-launches-non-compliance-alert-response-portal-for-employers-to-explain-delays-11796954222884.html",
+      "summary": "EPFO has launched the Non-Compliance Alert Response portal, allowing employers to respond online to compliance nudges over non-filing of ECRs or non-payment of PF contributions and",
       "source": "Livemint",
       "section": "Money",
-      "published": "2026-12-10T03:23+00:00"
+      "published": "2026-12-11T02:48+00:00"
     },
     {
-      "title": "Positive breakout: These 4 stocks close above their 200 DMA",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-close-above-their-200-dma/slideshow/136609533.cms",
-      "summary": "Four Nifty 500 stocks, HFCL, Endurance Technologies, Exide Industries and Hexaware Technologies, gained over 3.5% on December 9, 2026, and crossed above their respective 200-day mo",
+      "title": "Stock Market LIVE: GIFT Nifty slumps 200 pts; Asia markets slide as selloff in tech shares deepens",
+      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+      "summary": "Sensex Today | Stock Market LIVE Updates, Friday: The GIFT Nifty indicated that the Nifty50 may open sharply lower amid negative global cues. Asian markets were trading sharply low",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T02:47+00:00"
+    },
+    {
+      "title": "Oil prices fall after US House vote to curb Iran war, Netanyahu ouster",
+      "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
+      "summary": "Brent crude slipped 1.29% to $89.02 a barrel and US WTI fell 1.44% to $80.73, with both benchmarks on track for weekly losses of nearly 3%",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T02:31+00:00"
+    },
+    {
+      "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+      "summary": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest reco",
       "source": "Economic Times",
       "section": "Markets",
-      "published": "2026-12-10T02:54+00:00"
+      "published": "2026-12-11T02:30+00:00"
+    },
+    {
+      "title": "Oyo parent PRISM allots ₹1,507 cr shares to anchor investors ahead of IPO",
+      "link": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
+      "summary": "LIC and Singapore government among anchor investors allotted 1.16 billion shares at ₹13 apiece; PRISM aims to raise $360.25 million at a valuation of up to $2.5 billion",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T02:30+00:00"
+    },
+    {
+      "title": "Tech charts, derivatives data hint at bearish bias for Nifty: Analysts",
+      "link": "https://www.business-standard.com/markets/news/tech-charts-derivatives-data-hint-at-bearish-bias-for-nifty-analysts-126121100090_1.html",
+      "summary": "Neel Parekh, Derivatives Analyst at SAMCO Securities says that the derivatives data suggests key support for Nifty at 25,500; below which the analyst fears the index could slide to",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T02:11+00:00"
+    },
+    {
+      "title": "Bank holiday today: Are SBI, HDFC closed for third day in Gangtok on 11 Dec for Namsoong? Check week ahead, RBI calendar",
+      "link": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-branch-closed-third-day-gangtok-friday-11-december-namsoong-losoong-week-rbi-calendar-11796953615362.html",
+      "summary": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weeke",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-11T02:03+00:00"
+    },
+    {
+      "title": "Sovereign Gold Bond redemption: RBI fixes ₹12,894 early exit price for SGB 2019-20 Series I; investors gain up to 309%",
+      "link": "https://www.livemint.com/money/personal-finance/sovereign-gold-bond-redemption-rbi-fixes-12-894-early-exit-price-for-sgb-2019-20-series-i-investors-gain-up-to-309-11796949398386.html",
+      "summary": "The RBI has announced the premature redemption terms for Sovereign Gold Bond 2019-20 Series I. Investors can exit at the redemption price of ₹12,894 per gram, with potential capita",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-11T01:58+00:00"
+    },
+    {
+      "title": "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+      "link": "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html",
+      "summary": "Stocks to watch today: Shaun William Calvert has resigned as the Chief Operations Officer (COO) and Senior Management Personnel (SMP) of Ola Electric.",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T01:58+00:00"
+    },
+    {
+      "title": "OYO IPO hits D-Street: Should you bid for ₹3,350-cr offer? Analysts answer",
+      "link": "https://www.business-standard.com/markets/news/oyo-ipo-hits-d-street-should-you-bid-for-3-350-cr-offer-analysts-answer-126121000664_1.html",
+      "summary": "OYO IPO is priced at ₹12 to ₹13 per share. The entire IPO is a fresh share sale, and the proceeds raised will be received by the company.",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T01:56+00:00"
+    },
+    {
+      "title": "Is the worst over for gold, bitcoin? Chris Wood of Jefferies answers",
+      "link": "https://www.business-standard.com/markets/news/is-the-worst-over-for-gold-bitcoin-chris-wood-of-jefferies-answers-126121100089_1.html",
+      "summary": "The next Bitcoin halving is expected to occur around April 2028. The pre-halving period, Wood said, has historically been positive for the price.",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-11T01:52+00:00"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a gap-down start; Asian shares trade lower",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-11T01:47+00:00"
+    },
+    {
+      "title": "King dollar reigns as AI trade turns sour",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms",
+      "summary": "The US dollar has soared to a 21-month high, driven by a global equities selloff and heightened inflation concerns. This year alone, the dollar has appreciated over 7%, outpacing c",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-11T01:35+00:00"
+    },
+    {
+      "title": "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms",
+      "summary": "Asian stock markets plummeted as US equity-index futures took a hit due to escalating worries over funding for the artificial-intelligence expansion. The dollar soared to its highe",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-11T00:41+00:00"
+    },
+    {
+      "title": "Reading, regrets, and contrarian bets: Market voices take on the rapid-fire",
+      "link": "https://www.livemint.com/money/reading-regrets-and-contrarian-bets-market-voices-take-on-the-rapidfire-11796914763700.html",
+      "summary": "From a shared love for reading to betting against hot themes, market veterans reveal their best money rules, portfolio roasts and tips at the Mint Money Festival 2026.",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-11T00:30+00:00"
+    },
+    {
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+      "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T18:25+00:00"
+    },
+    {
+      "title": "NFO alert: Tata Mutual Fund launches 2 new sectoral index funds – Check minimum Investment, closing date, fund category",
+      "link": "https://www.livemint.com/money/personal-finance/nfo-alert-tata-mutual-fund-launches-2-new-sectoral-index-funds-check-minimum-investment-closing-date-fund-category-11796920585830.html",
+      "summary": "Both schemes are passively managed index funds designed to track their respective benchmark indices",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-10T18:12+00:00"
+    },
+    {
+      "title": "Buying a house? Can the income tax department tax discounts offered by builders for early payments? What ITAT ruled",
+      "link": "https://www.livemint.com/money/personal-finance/buying-a-house-can-the-income-tax-department-tax-discounts-offered-by-builders-for-early-payments-what-itat-ruled-11796923892617.html",
+      "summary": "Can homebuyers be taxed on discounts offered by builders for early or timely payments? ITAT has ruled that contractual rebates cannot automatically be treated as income, deleting a",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-10T18:04+00:00"
+    },
+    {
+      "title": "Final Directions on Concentration Norms of RCBs",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+      "summary": "Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft direct",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T18:00+00:00"
+    },
+    {
+      "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
+      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand pro",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-10T17:36+00:00"
+    },
+    {
+      "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+      "summary": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table. Major Items of India's Balance of Payments (US$ billion) Item October 2",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T17:30+00:00"
+    },
+    {
+      "title": "SAT asks Sebi to share additional data sought by Jane Street",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
+      "summary": "The Securities Appellate Tribunal has determined that the Securities and Exchange Board of India (Sebi) must furnish additional materials to Jane Street, the hedge fund. Jane Stree",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-10T17:26+00:00"
+    },
+    {
+      "title": "Gold, silver extend losses as Fed raises rates, signals further hikes",
+      "link": "https://www.business-standard.com/markets/news/gold-silver-extend-losses-as-fed-raises-rates-signals-further-hikes-126121001177_1.html",
+      "summary": "Analysts see limited downside despite firm dollar and hawkish rate signals",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-10T17:19+00:00"
+    },
+    {
+      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+      "summary": "NBFC Sector has grown rapidly in recent years and many NBFCs have assumed systemic significance. With the growth, there has been an increasing interest in acquiring stake in NBFCs ",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T17:15+00:00"
+    },
+    {
+      "title": "From ₹5,000 to ₹3 lakh a month: How a Hyderabad techie built a dessert business while pursuing engineering",
+      "link": "https://www.livemint.com/money/from-5-000-to-3-lakh-a-month-how-a-hyderabad-techie-built-a-dessert-business-while-pursuing-engineering-11796914685806.html",
+      "summary": "Hyderabad's Sathwika Pendem started selling cheesecakes at 19 with a small investment while pursuing engineering. Her venture expanded from a roadside stall to a dessert truck and ",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-10T17:12+00:00"
+    },
+    {
+      "title": "Taxpayer wins legal battle over Swiss account: Delhi HC quashes ₹1.20 crore tax addition, sets aside ITAT ruling",
+      "link": "https://www.livemint.com/money/personal-finance/taxpayer-wins-legal-battle-over-swiss-account-delhi-hc-quashes-rs-1-20-crore-tax-addition-sets-aside-itat-ruling-11796918557183.html",
+      "summary": "The High Court held that the tax department had already possessed the documents allegedly linking the taxpayer to the Swiss bank account before conducting the search.",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-10T17:01+00:00"
+    },
+    {
+      "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
+      "summary": "In the letter, Tata Sons specifies that on November 30, its board has voted to move ahead and comply with the RBI's norms on November 30, but added that the resolution is subject t",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-10T16:02+00:00"
+    },
+    {
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "summary": "The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T15:40+00:00"
+    },
+    {
+      "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+      "link": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms",
+      "summary": "Julius Baer Wealth Advisors has announced the appointment of Aditya Mishra as the new Market Head and CEO for India, effective from March 1, 2027. With a robust background in wealt",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-10T15:36+00:00"
+    },
+    {
+      "title": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
+      "summary": "The name of “JSC VTB Bank” has been altered to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934 vide Notification DoR.LIC.No.S5",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T15:10+00:00"
+    },
+    {
+      "title": "Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168",
+      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 23, 2026 – November 27, 2026. All F",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T11:55+00:00"
+    },
+    {
+      "title": "Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167",
+      "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 16, 2026 – November 20, 2026. All F",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-10T11:50+00:00"
+    },
+    {
+      "title": "Hemraj Group builds rice plants in Nigeria, expands export reach across Asia and Africa",
+      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/hemraj-group-builds-rice-plants-in-nigeria-expands-export-reach-across-asia-and-africa/articleshow/136620669.cms",
+      "summary": "Hemraj Group, an agro-processing and export company founded in 1958 in West Bengal, has grown into a business of around ₹2,000 crore with plants in India and Nigeria, operations in",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-10T11:09+00:00"
+    },
+    {
+      "title": "India, Canada seek intelligence-sharing safeguards after 2023 diplomatic rupture; pact likely during Modi visit",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-seek-intelligence-sharing-safeguards-after-2023-diplomatic-rupture-pact-likely-during-modi-visit/articleshow/136617518.cms",
+      "summary": "India and Canada are working towards finalizing an accord to protect classified government information. Prime Minister Narendra Modi's bilateral visit to Canada is scheduled for De",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-10T09:33+00:00"
+    },
+    {
+      "title": "Sagarmala 2.0: How ₹8,872 crore plan aims to transform India's maritime economy",
+      "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/sagarmala-2-0-how-8872-crore-plan-aims-to-transform-indias-maritime-economy/videoshow/136616677.cms",
+      "summary": "",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-10T08:52+00:00"
+    },
+    {
+      "title": "Canada wants a US alternative. Is India the answer? Modi visit puts trade deal in focus",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms",
+      "summary": "India and Canada are close to finalizing a Comprehensive Economic Partnership Agreement during Prime Minister Narendra Modi's upcoming visit. Both nations aim to strengthen their e",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-10T08:20+00:00"
+    },
+    {
+      "title": "India-EU FTA benefits hinge on exporters meeting European standards: Deloitte",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-benefits-hinge-on-exporters-meeting-european-standards-deloitte/articleshow/136611207.cms",
+      "summary": "The India-European Union free trade agreement is expected to provide significant opportunities for Indian businesses. Exporters will need to comply with European standards and regu",
+      "source": "Economic Times",
+      "section": "Economy",
+      "published": "2026-12-10T04:59+00:00"
     },
     {
       "title": "India-EU 'mother of all deals' clears key hurdle; 90% of tariffs set for cuts",
@@ -24,182 +304,6 @@
       "source": "Economic Times",
       "section": "Economy",
       "published": "2026-12-10T02:52+00:00"
-    },
-    {
-      "title": "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
-      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-buoyed-by-flows-retreat-in-us-yields-despite-hawkish-fed/articleshow/136609171.cms",
-      "summary": "The Indian rupee is anticipated to open with modest gains as it benefits from lower US Treasury yields. Following the recent Federal Reserve interest rate increase, the dollar saw ",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T02:28+00:00"
-    },
-    {
-      "title": "Gold slips from 3-week high as markets assess Fed decision",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms",
-      "summary": "Gold prices have seen a dip after reaching a peak not seen in three weeks, largely due to recent moves from the US Federal Reserve. Investors are now piecing together the effects o",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T02:09+00:00"
-    },
-    {
-      "title": "Bank holiday today: Are SBI, HDFC closed in Gangtok on Thursday, 10 December for Losoong festival? Check RBI calendar",
-      "link": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-branch-closed-shillong-thursdsy-10-december-lampoong-festival-rbi-calendar-11796867284089.html",
-      "summary": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weeke",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-10T02:09+00:00"
-    },
-    {
-      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/articleshow/136608890.cms",
-      "summary": "In a pivotal move on Wednesday, the Federal Reserve lifted interest rates by 25 basis points, indicating potential further increases ahead. This decision led to a surge in the US d",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T02:05+00:00"
-    },
-    {
-      "title": "Gold took 28 years to recover its 1980 peak in dollars, but 10 years in rupees: What past cycles tell Indian investors",
-      "link": "https://www.livemint.com/money/personal-finance/gold-took-28-years-to-recover-its-1980-peak-in-dollars-but-10-years-in-rupees-what-past-cycles-tell-indian-investors-11796863057923.html",
-      "summary": "Gold prices have corrected sharply from their January 2026 peak, bringing currency movements into focus. Historical data shows that gold took 28 years to recover its 1980 peak in d",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-10T02:02+00:00"
-    },
-    {
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
-      "summary": "",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T01:38+00:00"
-    },
-    {
-      "title": "KKR’s Wood sees pig-in-a-python problem in private equity",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
-      "summary": "KKR & Co partner Alisa Wood highlighted the exit difficulties faced by private equity firms amid current market conditions. There are approximately 32,000 unrealized private equity",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T01:34+00:00"
-    },
-    {
-      "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms",
-      "summary": "Investors welcomed the positive tone of Federal Reserve Chair Kevin Warsh after the recent interest-rate hike. This led to a surge in tech stocks, notably Nvidia Corp., which gaine",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T00:55+00:00"
-    },
-    {
-      "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
-      "summary": "Nvidia's stock prices rose after the release of its quarterly earnings report, coinciding with a drastic cut in CEO Jensen Huang's salary to just $1 annually. Amid scrutiny over pe",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-10T00:45+00:00"
-    },
-    {
-      "title": "NFO alert: Abakkus Mutual Fund launches open-ended dynamic asset allocation fund – Check closing date, min investment",
-      "link": "https://www.livemint.com/money/personal-finance/nfo-alert-abakkus-mutual-fund-launches-open-ended-dynamic-asset-allocation-fund-check-closing-date-min-investment-11796840587689.html",
-      "summary": "The Abakkus Dynamic Asset Allocation Fund will invest in equity and debt instruments, with the flexibility to use derivatives to hedge market exposure",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-09T19:17+00:00"
-    },
-    {
-      "title": "Second Meeting of Payments Regulatory Board",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
-      "summary": "The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T18:30+00:00"
-    },
-    {
-      "title": "Raipur consumer commission orders post office to pay woman ₹6.04 lakh over unauthorised account withdrawals; here's why",
-      "link": "https://www.livemint.com/money/raipur-consumer-commission-orders-post-office-to-pay-woman-6-04-lakh-over-unauthorised-account-withdrawals-heres-why-11796838738682.html",
-      "summary": "A 45-year-old woman filed complaint against the Postmaster General, Raipur, and others. Commission held the department guilty of deficiency in service and unfair trade practice.",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-09T18:13+00:00"
-    },
-    {
-      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on December 10, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161",
-      "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated September 30, 2019 (SGB 2019-20 Series VII - Issue date December 10, 2019) on Sovereign Gold Bond Scheme, premature redemp",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T17:35+00:00"
-    },
-    {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The U.P Civil Secretariat Primary Co-operative Bank Ltd., Vidhan Bhawan, Lucknow, U.P – Extension of period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160",
-      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The U.P. Civil Secretariat Primary Co-operative Bank Ltd.,",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T17:30+00:00"
-    },
-    {
-      "title": "Where to invest ₹10 lakh in 2027: Equity, gold or silver? Here's how experts split your portfolio",
-      "link": "https://www.livemint.com/money/personal-finance/where-to-invest-10-lakh-in-2027-equity-gold-or-silver-heres-how-experts-split-your-portfolio-11796834188304.html",
-      "summary": "Gold and silver have appreciated significantly, but equities could offer a more favourable risk-reward profile in the coming year.",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-09T17:26+00:00"
-    },
-    {
-      "title": "Bank’s 5-day forex delay costs Kota retiree ₹6,500—consumer panel orders lender to pay ₹36,500",
-      "link": "https://www.livemint.com/money/banks-5-day-forex-delay-costs-kota-retiree-6-500-consumer-panel-orders-lender-to-pay-36500-11796834340055.html",
-      "summary": "The retiree had reportedly completed all paperwork and received an acknowledgement at an exchange rate of ₹60.51 per Canadian dollar, only for a technical glitch to hold up the tra",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-09T17:19+00:00"
-    },
-    {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Amanath Co-operative Bank Ltd., Bangalore - Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159",
-      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Amanath Co-operative Bank Ltd., Bangalore vide Directive N",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T17:15+00:00"
-    },
-    {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158",
-      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Kanaka Pattana Sahakara Bank Niyamita, Davangere vide Dire",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T17:10+00:00"
-    },
-    {
-      "title": "Reserve Money and Money Supply for the fortnight ended on November 30, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157",
-      "summary": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 30, 2026. Ajit Prasad Deputy General Manager (Communications) Press R",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T17:05+00:00"
-    },
-    {
-      "title": "Gold-silver ratio hits 82: Why silver looks undervalued now and how equities stack up against the yellow metal",
-      "link": "https://www.livemint.com/money/personal-finance/goldsilver-ratio-hits-82-why-silver-looks-undervalued-now-and-how-equities-stack-up-against-the-yellow-metal-11796828504573.html",
-      "summary": "The sharp correction in silver prices has pushed the gold-silver ratio to around 82, raising questions about whether the white metal is now undervalued compared with gold.",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-09T16:30+00:00"
-    },
-    {
-      "title": "Treasury Bills: Full Auction Result",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
-      "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 184 80 151 (ii) Amount 56,216.500 22,847.00",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T14:40+00:00"
-    },
-    {
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155",
-      "summary": "T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.4911 (YTM: 6.1449%) 9",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-09T13:10+00:00"
     },
     {
       "title": "Flood compensation and canal Water to Fields: The Mann government’s 2027 Report Card on farmers’ issues",
@@ -216,46 +320,6 @@
       "source": "Economic Times",
       "section": "Economy",
       "published": "2026-12-09T06:11+00:00"
-    },
-    {
-      "title": "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/wholesale-inflation-likely-to-remain-in-double-digits-in-fy27-despite-nov-moderation-report/articleshow/136580635.cms",
-      "summary": "Wholesale price inflation in India is projected to ease slightly to 12.09 percent in November. This moderation is attributed to a favorable base effect and decreasing fuel inflatio",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-09T05:04+00:00"
-    },
-    {
-      "title": "More rice, less relief! Fresh harvests fail to ease food bills as Asia faces a weather threat it can't ignore",
-      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/more-rice-less-relief-fresh-harvests-fail-to-ease-food-bills-as-asia-faces-a-weather-threat-it-cant-ignore-asian-rice-prices-indian-rice-el-nio-impact-on-rice-production-rice-supply-shortage/articleshow/136578314.cms",
-      "summary": "Asia’s rice prices are surging despite fresh harvests as extreme weather, drought, floods and high fertiliser and fuel costs hit production in major exporters India, Thailand and V",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-09T03:03+00:00"
-    },
-    {
-      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms",
-      "summary": "India is seeking a significant investment commitment from Canada in exchange for better access to its agricultural market. Prime Minister Narendra Modi's upcoming visit may facilit",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-09T01:05+00:00"
-    },
-    {
-      "title": "India-Canada CEPA to target $50 billion trade by 2030, MEA says New Delhi eyes long-term LNG, LPG supply deals",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms",
-      "summary": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) to expand trade and achieve a bilateral trade target of $50 billion by 2030, the Ministry of ",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-08T15:26+00:00"
-    },
-    {
-      "title": "SC Agrotech to raise up to Rs 300 crore for business expansion",
-      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/sc-agrotech-to-raise-up-to-rs-300-crore-for-business-expansion/articleshow/136562821.cms",
-      "summary": "SC Agrotech plans to raise up to Rs 300 crore through a Qualified Institutions Placement (QIP) to fund technology ventures, digital-product development, infrastructure, marketing, ",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-08T13:20+00:00"
     }
   ]
 }
