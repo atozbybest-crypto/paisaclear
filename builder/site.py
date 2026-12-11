@@ -452,7 +452,7 @@ def page(
   </button>
   <section class="ap-panel" id="ap-panel" aria-hidden="true" aria-label="AskPaisa, answers from this site">
     <header class="ap-head">
-      <p class="ap-title">AskPaisa<span>Site answers first, then official sources</span></p>
+      <p class="ap-title">AskPaisa<span>Answers only from this site</span></p>
       <button class="ap-close" id="ap-close" type="button" aria-label="Close">×</button>
     </header>
     <div class="ap-log" id="ap-log" aria-live="polite"></div>
@@ -464,5 +464,6 @@ def page(
   </section>
 </div>
 <script src="{base}assets/js/askpaisa.js{vq}" defer></script>
+<script src="{base}assets/js/features.js{vq}" defer></script>
 {extra_scripts}<!--ANALYTICS--></body>
 </html>"""

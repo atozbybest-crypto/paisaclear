@@ -3057,3 +3057,15 @@ button, input, select { font: inherit; color: inherit; }
 .plan-card-outside .plan-name a { color: var(--ink); text-decoration: none; }
 .plan-card-outside .plan-name a:hover { text-decoration: underline; }
 .guide-h3 { font-family: var(--font-display); font-size: 1.02rem; margin: 22px 0 8px; }
+
+/* product explainer and daily brief */
+.explain { margin: 14px 0 0; }
+.explain-btn { font-size: .82rem; padding: 9px 14px; }
+.explain-out { margin-top: 12px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); font-size: .87rem; line-height: 1.6; }
+.explain-out p { margin: 0 0 10px; }
+.explain-note { font-size: .72rem; color: var(--ink-3); margin-top: 10px; }
+.brief { margin: 0 0 22px; padding: 16px 18px; background: #F3F8F4; border: 1px solid #CFE3D4; border-radius: var(--radius); }
+.brief-title { font-family: var(--font-display); font-size: .95rem; margin: 0 0 8px; color: var(--green); }
+.brief-lines { margin: 0; padding-left: 18px; font-size: .86rem; line-height: 1.6; }
+.brief-lines li { margin-bottom: 5px; }
+.brief-note { margin: 10px 0 0; font-size: .72rem; color: var(--ink-3); }

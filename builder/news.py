@@ -60,6 +60,12 @@ def page(news: dict) -> str:
       <div class="faq-chips">{chips}</div>
     </div>
 
+    <div class="brief" id="brief-box" hidden>
+      <h2 class="brief-title">Today in three lines</h2>
+      <ul class="brief-lines" id="brief-lines"></ul>
+      <p class="brief-note">Written from the headlines below, each attributed to its publisher.</p>
+    </div>
+
     <div class="news-grid" id="news-grid">
       {"".join(cards)}
     </div>

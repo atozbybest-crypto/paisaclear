@@ -552,6 +552,15 @@ def product_page(ctx: dict, product: dict) -> str:
         or product["lastVerified"]
     )
 
+    explain_block = f"""
+    <div class="explain" data-slug="{esc(product['slug'])}">
+      <button type="button" class="btn-ghost explain-btn" id="explain-btn">
+        Explain this in plain English
+      </button>
+      <div class="explain-out" id="explain-out" hidden></div>
+    </div>
+"""
+
     # Curated alternatives: same category first, then the goal-based map.
     related = [p for p in ctx["products"] if p["slug"] in CURATED_ALTERNATIVES.get(product["slug"], [])]
     if not related:
@@ -599,6 +608,7 @@ def product_page(ctx: dict, product: dict) -> str:
         <h1>{esc(product["name"])}</h1>
         <p class="product-provider">{esc(product["provider"])} · {esc(category["name"])}</p>
         <p class="product-oneliner">{esc(product["oneLiner"])}</p>
+        {explain_block}
       </div>
     </div>
   </div>
