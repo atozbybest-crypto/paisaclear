@@ -173,12 +173,6 @@ def page() -> str:
       <li>{icon("alert", "icon icon-sm")}<span>It does not predict returns. Every rate on a product page carries the date it applied.</span></li>
     </ul>
 
-    <h2 class="guide-h2">Need a rule explained?</h2>
-    <p class="guide-p">
-      Use <strong>Ask Paisa</strong> — the chat at the bottom right of every page. It reads official sources and
-      answers with citations, so a product page never has to be taken on trust.
-    </p>
-  </div>
-</section>
+    </section>
 
 """

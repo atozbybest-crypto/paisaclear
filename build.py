@@ -240,6 +240,17 @@ def _article_body(html: str, extra: str) -> str:
 
 def main() -> int:
     ctx = build_context()
+
+    # The brief function reads the news feed at runtime, so publish a copy.
+    try:
+        import shutil as _shutil
+        _feed = CONTENT / "news.json"
+        if _feed.exists():
+            _target = SITE / "assets" / "data"
+            _target.mkdir(parents=True, exist_ok=True)
+            _shutil.copyfile(_feed, _target / "news.json")
+    except OSError:
+        pass
     products = ctx["products"]
     status_counts = ctx["status_counts"]
 

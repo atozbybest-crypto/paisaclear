@@ -100,6 +100,12 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: python tools/fetch_gold.py || echo "Gold fetch skipped"
 
+      - name: Fact-check published numbers
+        if: success() && steps.guard.outputs.skip != 'true'
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python tools/factcheck.py || echo "fact-check needs attention"
+
       - name: Rebuild the site
         if: success() && steps.guard.outputs.skip != 'true'
         env:
