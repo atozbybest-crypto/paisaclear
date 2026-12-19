@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T17:00:56Z",
+  "generatedAt": "2026-12-19T06:00:46Z",
   "note": "Machine-refreshable rates. `rbi` values are pulled by refresh_rbi.py; the small-savings values are entered by hand each quarter because the National Savings Institute site is not machine-readable from here.",
   "feeds": {
     "rbi": {
       "label": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/",
-      "fetchedAt": "2026-12-18T17:00:49Z",
+      "fetchedAt": "2026-12-19T06:00:40Z",
       "refreshable": true
     },
     "small-savings": {
@@ -108,9 +108,9 @@
       "confirmedViaUrl": "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent"
     },
     "nav-119063": {
-      "value": "₹251.18",
+      "value": "₹251.85",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -124,25 +124,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118701": {
-      "value": "₹7,072.38",
+      "value": "₹7,073.95",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118803": {
-      "value": "₹152.11",
+      "value": "₹152.21",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118968": {
-      "value": "₹590.31",
+      "value": "₹591.76",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -156,9 +156,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-101705": {
-      "value": "₹962.84",
+      "value": "₹963.63",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -276,9 +276,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-103734": {
-      "value": "₹38.32",
+      "value": "₹38.33",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-20",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -356,33 +356,33 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118364": {
-      "value": "₹3,486.47",
+      "value": "₹3,487.20",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118371": {
-      "value": "₹43.10",
+      "value": "₹43.11",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118387": {
-      "value": "₹49.41",
+      "value": "₹49.43",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118419": {
-      "value": "₹171.61",
+      "value": "₹172.57",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -390,47 +390,47 @@
     "nav-118464": {
       "value": "₹41.32",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118473": {
-      "value": "₹190.12",
+      "value": "₹190.35",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118479": {
-      "value": "₹98.39",
+      "value": "₹98.75",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118481": {
-      "value": "₹177.30",
+      "value": "₹177.45",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118482": {
-      "value": "₹57.53",
+      "value": "₹57.68",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118485": {
-      "value": "₹53.96",
+      "value": "₹54.22",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -476,9 +476,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118537": {
-      "value": "₹540.33",
+      "value": "₹542.19",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -524,137 +524,137 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118589": {
-      "value": "₹750.63",
+      "value": "₹752.48",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118615": {
-      "value": "₹64.63",
+      "value": "₹64.80",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118617": {
-      "value": "₹104.45",
+      "value": "₹104.76",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118620": {
-      "value": "₹144.67",
+      "value": "₹145.68",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118624": {
-      "value": "₹79.97",
+      "value": "₹80.25",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118632": {
-      "value": "₹107.71",
+      "value": "₹108.05",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118668": {
-      "value": "₹4,985.41",
+      "value": "₹5,019.95",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118678": {
-      "value": "₹1,646.15",
+      "value": "₹1,652.78",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118709": {
-      "value": "₹4,343.86",
+      "value": "₹4,344.12",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118724": {
-      "value": "₹225.11",
+      "value": "₹224.86",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118736": {
-      "value": "₹218.72",
+      "value": "₹218.80",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118741": {
-      "value": "₹47.43",
+      "value": "₹47.56",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118759": {
-      "value": "₹705.25",
+      "value": "₹715.94",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118778": {
-      "value": "₹206.46",
+      "value": "₹207.32",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118784": {
-      "value": "₹247.26",
+      "value": "₹248.70",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118791": {
-      "value": "₹45.51",
+      "value": "₹45.55",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118794": {
-      "value": "₹124.99",
+      "value": "₹125.22",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -662,31 +662,31 @@
     "nav-118814": {
       "value": "₹67.65",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118825": {
-      "value": "₹135.76",
+      "value": "₹135.83",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118834": {
-      "value": "₹185.59",
+      "value": "₹186.24",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118840": {
-      "value": "₹2,688.00",
+      "value": "₹2,688.38",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -732,33 +732,33 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118935": {
-      "value": "₹936.60",
+      "value": "₹938.59",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118987": {
-      "value": "₹35.34",
+      "value": "₹35.33",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118989": {
-      "value": "₹234.30",
+      "value": "₹235.82",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119018": {
-      "value": "₹1,296.97",
+      "value": "₹1,298.82",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -772,41 +772,41 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119060": {
-      "value": "₹1,595.25",
+      "value": "₹1,597.81",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119065": {
-      "value": "₹800.48",
+      "value": "₹801.20",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119133": {
-      "value": "₹55.92",
+      "value": "₹56.00",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119178": {
-      "value": "₹544.26",
+      "value": "₹546.69",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119202": {
-      "value": "₹563.86",
+      "value": "₹563.54",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -878,7 +878,7 @@
     "nav-120256": {
       "value": "₹36.72",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -892,9 +892,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-111954": {
-      "value": "₹106.43",
+      "value": "₹105.77",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -908,25 +908,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-113049": {
-      "value": "₹106.60",
+      "value": "₹105.93",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-113069": {
-      "value": "₹269.11",
+      "value": "₹269.83",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-113076": {
-      "value": "₹106.95",
+      "value": "₹106.28",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -940,9 +940,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-114456": {
-      "value": "₹67.13",
+      "value": "₹67.51",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -972,73 +972,73 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-115934": {
-      "value": "₹36.97",
+      "value": "₹36.72",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-116077": {
-      "value": "₹35.07",
+      "value": "₹34.73",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119132": {
-      "value": "₹38.87",
+      "value": "₹38.61",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120531": {
-      "value": "₹36.59",
+      "value": "₹36.24",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-121146": {
-      "value": "₹281.42",
+      "value": "₹282.20",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-121366": {
-      "value": "₹291.38",
+      "value": "₹292.16",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-123004": {
-      "value": "₹29.60",
+      "value": "₹29.69",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-128331": {
-      "value": "₹138.40",
+      "value": "₹138.23",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-131331": {
-      "value": "₹962.65",
+      "value": "₹963.45",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1052,33 +1052,33 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-133307": {
-      "value": "₹29.43",
+      "value": "₹29.45",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120333": {
-      "value": "₹66.69",
+      "value": "₹66.71",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120338": {
-      "value": "₹40.37",
+      "value": "₹40.36",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-134782": {
-      "value": "₹147.47",
+      "value": "₹147.87",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1092,9 +1092,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120377": {
-      "value": "₹91.90",
+      "value": "₹91.92",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1126,7 +1126,7 @@
     "nav-151365": {
       "value": "₹12.99",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1140,17 +1140,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-135607": {
-      "value": "₹288.39",
+      "value": "₹289.15",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-135672": {
-      "value": "₹945.42",
+      "value": "₹946.69",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1164,49 +1164,49 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-135853": {
-      "value": "₹289.68",
+      "value": "₹290.45",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-135854": {
-      "value": "₹94.99",
+      "value": "₹95.08",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-136473": {
-      "value": "₹290.99",
+      "value": "₹291.80",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-139455": {
-      "value": "₹14.37",
+      "value": "₹14.41",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-139496": {
-      "value": "₹29.90",
+      "value": "₹29.92",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-139519": {
-      "value": "₹19.90",
+      "value": "₹20.00",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1220,17 +1220,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118421": {
-      "value": "₹113.58",
+      "value": "₹113.75",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118424": {
-      "value": "₹244.39",
+      "value": "₹244.43",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1244,17 +1244,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118650": {
-      "value": "₹339.68",
+      "value": "₹340.51",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118692": {
-      "value": "₹144.06",
+      "value": "₹143.96",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1268,17 +1268,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118950": {
-      "value": "₹293.03",
+      "value": "₹293.77",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118955": {
-      "value": "₹2,465.44",
+      "value": "₹2,471.65",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1300,17 +1300,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119292": {
-      "value": "₹63.73",
+      "value": "₹63.90",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119354": {
-      "value": "₹344.26",
+      "value": "₹346.23",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1324,9 +1324,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119727": {
-      "value": "₹462.51",
+      "value": "₹463.27",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1340,9 +1340,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119835": {
-      "value": "₹423.28",
+      "value": "₹425.61",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1356,17 +1356,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120348": {
-      "value": "₹171.27",
+      "value": "₹172.45",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120413": {
-      "value": "₹172.12",
+      "value": "₹172.96",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1388,17 +1388,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120599": {
-      "value": "₹942.01",
+      "value": "₹947.80",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120823": {
-      "value": "₹720.28",
+      "value": "₹721.70",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1412,33 +1412,33 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-139839": {
-      "value": "₹284.07",
+      "value": "₹284.82",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-139840": {
-      "value": "₹910.64",
+      "value": "₹911.33",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140084": {
-      "value": "₹292.86",
+      "value": "₹293.64",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140085": {
-      "value": "₹788.41",
+      "value": "₹791.13",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1446,39 +1446,39 @@
     "nav-140086": {
       "value": "₹1,000.00",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140087": {
-      "value": "₹658.84",
+      "value": "₹662.25",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140088": {
-      "value": "₹103.11",
+      "value": "₹102.47",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140089": {
-      "value": "₹103.59",
+      "value": "₹106.83",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140094": {
-      "value": "₹481.25",
+      "value": "₹486.42",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1492,17 +1492,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118672": {
-      "value": "₹44.82",
+      "value": "₹44.79",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-118859": {
-      "value": "₹3,048.36",
+      "value": "₹3,048.93",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1510,31 +1510,31 @@
     "nav-118942": {
       "value": "₹68.27",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119053": {
-      "value": "₹508.86",
+      "value": "₹509.30",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119062": {
-      "value": "₹130.92",
+      "value": "₹131.02",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119091": {
-      "value": "₹5,669.38",
+      "value": "₹5,670.60",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1548,17 +1548,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119135": {
-      "value": "₹2,800.46",
+      "value": "₹2,801.03",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119160": {
-      "value": "₹622.57",
+      "value": "₹624.73",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1572,25 +1572,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119231": {
-      "value": "₹410.87",
+      "value": "₹412.62",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119415": {
-      "value": "₹3,327.97",
+      "value": "₹3,329.98",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-20",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119723": {
-      "value": "₹484.43",
+      "value": "₹486.24",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1604,9 +1604,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120591": {
-      "value": "₹101.66",
+      "value": "₹102.33",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1620,9 +1620,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-122389": {
-      "value": "₹67.89",
+      "value": "₹68.14",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1630,7 +1630,7 @@
     "nav-135916": {
       "value": "₹21.37",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1676,17 +1676,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120251": {
-      "value": "₹468.22",
+      "value": "₹468.72",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120308": {
-      "value": "₹168.56",
+      "value": "₹168.78",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1700,17 +1700,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120700": {
-      "value": "₹256.40",
+      "value": "₹257.12",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120819": {
-      "value": "₹503.79",
+      "value": "₹504.95",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1718,7 +1718,7 @@
     "nav-121279": {
       "value": "₹27.39",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1732,17 +1732,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147406": {
-      "value": "₹19.70",
+      "value": "₹19.74",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-148990": {
-      "value": "₹23.00",
+      "value": "₹23.04",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1764,25 +1764,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140095": {
-      "value": "₹385.22",
+      "value": "₹387.55",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140102": {
-      "value": "₹965.68",
+      "value": "₹964.28",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-140107": {
-      "value": "₹91.53",
+      "value": "₹91.79",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1796,17 +1796,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-141596": {
-      "value": "₹22.91",
+      "value": "₹23.02",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-141957": {
-      "value": "₹117.96",
+      "value": "₹118.87",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1820,25 +1820,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-143247": {
-      "value": "₹40.74",
+      "value": "₹40.87",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-144587": {
-      "value": "₹76.94",
+      "value": "₹77.21",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-145633": {
-      "value": "₹279.62",
+      "value": "₹280.36",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1852,33 +1852,33 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-146271": {
-      "value": "₹235.45",
+      "value": "₹236.87",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147483": {
-      "value": "₹65.35",
+      "value": "₹65.69",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147530": {
-      "value": "₹32.11",
+      "value": "₹31.97",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147579": {
-      "value": "₹92.35",
+      "value": "₹92.79",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1892,25 +1892,25 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147849": {
-      "value": "₹1,614.21",
+      "value": "₹1,614.24",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147906": {
-      "value": "₹753.07",
+      "value": "₹755.68",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147921": {
-      "value": "₹23.53",
+      "value": "₹23.67",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -1924,73 +1924,73 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-148408": {
-      "value": "₹35.95",
+      "value": "₹36.43",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-148445": {
-      "value": "₹1,434.33",
+      "value": "₹1,434.66",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-148572": {
-      "value": "₹43.13",
+      "value": "₹43.05",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-148927": {
-      "value": "₹156.71",
+      "value": "₹159.18",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-149285": {
-      "value": "₹128.79",
+      "value": "₹128.63",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-149381": {
-      "value": "₹10.34",
+      "value": "₹10.22",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-149464": {
-      "value": "₹148.45",
+      "value": "₹146.51",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-149801": {
-      "value": "₹61.61",
+      "value": "₹62.04",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-150445": {
-      "value": "₹58.40",
+      "value": "₹59.19",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -2004,9 +2004,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-150657": {
-      "value": "₹30.72",
+      "value": "₹30.93",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -2036,9 +2036,9 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-152106": {
-      "value": "₹24.61",
+      "value": "₹24.70",
       "label": "NAV per unit",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -2060,17 +2060,17 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-119609": {
-      "value": "₹361.36",
+      "value": "₹362.03",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120267": {
-      "value": "₹66.58",
+      "value": "₹66.75",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
@@ -2084,49 +2084,49 @@
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-120843": {
-      "value": "₹119.34",
+      "value": "₹119.69",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-125711": {
-      "value": "₹38.62",
+      "value": "₹38.72",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-144905": {
-      "value": "₹23.63",
+      "value": "₹23.71",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-147625": {
-      "value": "₹28.12",
+      "value": "₹28.23",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-149303": {
-      "value": "₹19.25",
+      "value": "₹19.30",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
     },
     "nav-152002": {
-      "value": "₹35.74",
+      "value": "₹36.04",
       "label": "NAV, direct plan",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Published daily by AMFI",
       "sourceUrl": "https://www.amfiindia.com/mutual-fund",
       "sourceLabel": "AMFI — mutual fund NAV data"
