@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T17:00:50Z",
+  "generatedAt": "2026-12-21T06:00:38Z",
   "note": "Machine-refreshable rates. `rbi` values are pulled by refresh_rbi.py; the small-savings values are entered by hand each quarter because the National Savings Institute site is not machine-readable from here.",
   "feeds": {
     "rbi": {
       "label": "Reserve Bank of India",
       "url": "https://www.rbi.org.in/",
-      "fetchedAt": "2026-12-20T17:00:50Z",
+      "fetchedAt": "2026-12-21T06:00:38Z",
       "refreshable": true
     },
     "small-savings": {
@@ -190,7 +190,7 @@
     "tbill-91": {
       "value": "6.1342%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -200,7 +200,7 @@
     "tbill-182": {
       "value": "6.6400%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -210,7 +210,7 @@
     "tbill-364": {
       "value": "6.7300%",
       "label": "Cut-off yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Set at each auction; moves weekly",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -218,9 +218,9 @@
       "confirmedViaUrl": "https://www.rbi.org.in/"
     },
     "gs-2029": {
-      "value": "6.8542%",
+      "value": "6.8433%",
       "label": "Market yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -228,9 +228,9 @@
       "confirmedViaUrl": "https://www.rbi.org.in/"
     },
     "gs-2031": {
-      "value": "7.0919%",
+      "value": "7.1184%",
       "label": "Market yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -238,9 +238,9 @@
       "confirmedViaUrl": "https://www.rbi.org.in/"
     },
     "gs-2036": {
-      "value": "7.2358%",
+      "value": "7.2289%",
       "label": "Market yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -248,9 +248,9 @@
       "confirmedViaUrl": "https://www.rbi.org.in/"
     },
     "gs-2041": {
-      "value": "7.3983%",
+      "value": "7.3919%",
       "label": "Market yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
@@ -258,9 +258,9 @@
       "confirmedViaUrl": "https://www.rbi.org.in/"
     },
     "gs-2056": {
-      "value": "7.6485%",
+      "value": "7.6724%",
       "label": "Market yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "cadence": "Moves continuously with the market",
       "sourceUrl": "https://www.rbi.org.in/",
       "sourceLabel": "Reserve Bank of India — current rates",
