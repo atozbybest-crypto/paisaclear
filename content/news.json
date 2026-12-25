@@ -1,13 +1,125 @@
 {
-  "updatedAt": "2026-12-25T06:01+00:00",
+  "updatedAt": "2026-12-25T17:01+00:00",
   "items": [
     {
-      "title": "Failed UPI transactions to earn customers ₹100 per day: RBI makes automatic compensation mandatory",
-      "link": "https://www.livemint.com/money/failed-upi-transactions-to-earn-customers-100-per-day-rbi-makes-automatic-compensation-mandatory-11798177431204.html",
-      "summary": "The RBI has mandated ₹100 per day compensation for customers if failed UPI, ATM, IMPS or card transactions are not reversed within the prescribed timelines. The compensation will b",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 ",
+      "source": "RBI",
+      "section": "Policy",
+      "published": "2026-12-25T17:00+00:00"
+    },
+    {
+      "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+      "link": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
+      "summary": "Carlyle-backed Quest Global has filed for a ₹10,766 crore IPO, comprising a fresh issue and an offer for sale by founders and existing investors.",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-25T16:48+00:00"
+    },
+    {
+      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "link": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+      "summary": "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle.",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-25T16:42+00:00"
+    },
+    {
+      "title": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
+      "link": "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html",
+      "summary": "The extension is expected to benefit establishments that manage employees' retirement savings through private PF trusts but have not obtained the mandatory exemption notification u",
       "source": "Livemint",
       "section": "Money",
-      "published": "2026-12-25T05:48+00:00"
+      "published": "2026-12-25T16:37+00:00"
+    },
+    {
+      "title": "₹2.59 lakh rent, ₹1.09 lakh for domestic help: Indian couple in Barcelona spends ₹6 lakh a month—still invests ₹7.8 lakh",
+      "link": "https://www.livemint.com/money/259-lakh-rent-1-09-lakh-for-domestic-help-indian-couple-in-barcelona-spends-6-lakh-a-month-still-invests-7-8-lakh-11798209922041.html",
+      "summary": "The couple cautioned Indian tech workers eyeing Europe not to be swayed by headline salaries alone, estimating that living in Pune would cost about 65% less and Mumbai roughly 50% ",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T15:12+00:00"
+    },
+    {
+      "title": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
+      "link": "https://www.livemint.com/money/punjab-and-haryana-hc-stays-bhagwant-manns-cash-scheme-why-did-court-put-9-300-crore-plan-on-hold-what-did-cm-say-11798202254200.html",
+      "summary": "The Punjab and Haryana High Court has stayed two Punjab government initiatives until the next hearing: a monthly assistance scheme for women and a video contest promoting it. Here'",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T13:32+00:00"
+    },
+    {
+      "title": "Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison",
+      "link": "https://www.livemint.com/money/personal-finance/pharma-mutual-funds-performance-sbi-healthcare-hdfc-pharma-nippon-india-pharma-and-more-returns-comparison-11798201658175.html",
+      "summary": "Pharma mutual funds offer investors an opportunity to invest in the pharmaceutical and healthcare sectors. In this article, we will look at the performance and compare the returns ",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T12:33+00:00"
+    },
+    {
+      "title": "UP CM Kamal Yojana: How to check Aadhaar DBT status and what to do if it shows inactive — FAQs answered",
+      "link": "https://www.livemint.com/money/up-cm-kamal-yojana-how-to-check-aadhaar-dbt-status-and-what-to-do-if-it-shows-inactive-faqs-answered-11798201241482.html",
+      "summary": "The financial assistance will be credited to their accounts through Direct Benefit Transfer (DBT). To facilitate this, an active Aadhaar-linked bank account in the applicant's name",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T12:29+00:00"
+    },
+    {
+      "title": "Sahara refund update: ₹10,700 crore repaid to over 48 lakh depositors. Have you received yours? Here’s how to check",
+      "link": "https://www.livemint.com/money/sahara-refund-update-10-700-crore-repaid-to-over-48-lakh-depositors-have-you-received-yours-here-s-how-to-check-11798196766097.html",
+      "summary": "Sahara refund update: Remaining eligible claimants will receive disbursements after verification of their claims, Pal told RS",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T11:25+00:00"
+    },
+    {
+      "title": "RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?",
+      "link": "https://www.livemint.com/money/personal-finance/rbi-banking-rulebook-2026-8-key-updates-on-digital-fraud-upi-sms-alerts-atms-and-fds-whats-in-store-for-new-year-11798191232164.html",
+      "summary": "RBI introduced several banking changes in 2026, covering digital fraud compensation, free SMS alerts, failed UPI and ATM refunds, FD interest disclosures, recurring payments and mo",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T10:25+00:00"
+    },
+    {
+      "title": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
+      "link": "https://www.livemint.com/money/personal-finance/banking-cyber-attack-in-india-list-of-banks-hit-by-so-far-is-your-bank-affected-check-here-tips-to-keep-money-safe-11798177252846.html",
+      "summary": "Several public and private sector banks, including Bank of India, CSB Bank, Punjab &amp; Sind Bank, Indian Bank, Kotak Mahindra Bank and Bank of Baroda, have reported cyber inciden",
+      "source": "Livemint",
+      "section": "Money",
+      "published": "2026-12-25T09:10+00:00"
+    },
+    {
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "summary": "Here are the 10 biggest Nifty gainers of 2026.",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-25T08:43+00:00"
+    },
+    {
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "summary": "India’s growth story needs a broader push. Ahead of the Union Budget, this article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate ",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-25T08:38+00:00"
+    },
+    {
+      "title": "Depositories roll out unified account statement with bank deposits",
+      "link": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
+      "summary": "CDSL and NSDL have expanded consolidated account statements to include eligible bank deposits alongside demat and mutual fund investments, subject to investor consent and bank part",
+      "source": "Business Standard",
+      "section": "Markets",
+      "published": "2026-12-25T07:36+00:00"
+    },
+    {
+      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "summary": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems.",
+      "source": "Economic Times",
+      "section": "Markets",
+      "published": "2026-12-25T05:52+00:00"
     },
     {
       "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price",
@@ -24,38 +136,6 @@
       "source": "Economic Times",
       "section": "Economy",
       "published": "2026-12-25T05:29+00:00"
-    },
-    {
-      "title": "Gold rate on December 25, Christmas: How much does 22k gold cost at Tanishq, Malabar and Kalyan Jewellers across cities?",
-      "link": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-25-christmas-how-much-does-22k-gold-cost-at-tanishq-malabar-and-kalyan-jewellers-across-cities-11798174088916.html",
-      "summary": "Gold prices in the retail market remained above ₹1.25 lakh per 10 grams for 24k gold on December 25, despite Christmas market closures. The latest 22k gold rates per 10 grams stood",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T05:29+00:00"
-    },
-    {
-      "title": "How much ancestral gold jewellery can you legally own? Check income tax rules, LTCG rate in India and documents needed",
-      "link": "https://www.livemint.com/money/how-much-ancestral-gold-jewellery-can-you-legally-own-check-income-tax-rules-ltcg-rate-in-india-and-documents-needed-11798176109515.html",
-      "summary": "Inheriting gold from parents or other relatives generally does not attract income tax, and the CBDT search guidelines do not limit legal ownership.&nbsp;",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T05:27+00:00"
-    },
-    {
-      "title": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
-      "link": "https://www.livemint.com/money/personal-finance/5-money-things-to-do-at-right-time-buying-gold-term-insurance-health-insurance-sip-investment-credit-card-shopping-11798174140525.html",
-      "summary": "Whether it is buying gold, purchasing term or health insurance, starting a SIP and shopping for a credit card, timing is very crucial.",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T05:09+00:00"
-    },
-    {
-      "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
-      "link": "https://www.livemint.com/money/personal-finance/bank-of-india-cyber-incident-what-should-you-do-if-your-account-is-hit-by-cyberattack-know-rbis-rules-on-refunds-11798167636198.html",
-      "summary": "Bank of India’s suspected cyber incident puts the spotlight on digital banking safety. RBI rules provide zero liability and transaction reversal in cases of negligence or deficienc",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T05:05+00:00"
     },
     {
       "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
@@ -90,36 +170,12 @@
       "published": "2026-12-25T04:08+00:00"
     },
     {
-      "title": "Insurance premiums, Bima Sugam and hospital bills: Nilesh Sathe explains",
-      "link": "https://www.livemint.com/money/personal-finance/insurance-premiums-bima-sugam-and-hospital-bills-nilesh-sathe-explains-11798086283345.html",
-      "summary": "Former Irdai member Nilesh Sathe questions Bima Sugam's ownership and pricing, explains the new motor insurance structure and offers advice on health premium hikes and hospital bil",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T03:30+00:00"
-    },
-    {
       "title": "Big Short’s Michael Burry places a bet on UK housing",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
       "summary": "Investor Michael Burry has bought shares in Barratt Redrow, citing Britain's housing shortage and the challenge of building homes. He noted the stock trades at roughly 60% of tangi",
       "source": "Economic Times",
       "section": "Markets",
       "published": "2026-12-25T03:11+00:00"
-    },
-    {
-      "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
-      "link": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-25-december-friday-24k-22k-gold-rates-999-silver-in-delhi-mumbai-kolkata-on-christmas-11798164813650.html",
-      "summary": "Gold and silver prices held firm on Christmas Day, 25 December, across major cities, including Delhi, Mumbai, Chennai and Bengaluru, with 24K gold at ₹1.25 lakh per 10 grams and 99",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T02:54+00:00"
-    },
-    {
-      "title": "7 days left for New Year: Christmas brings 3-day bank closure; 2 more holidays in select states next week in December",
-      "link": "https://www.livemint.com/money/personal-finance/7-days-left-for-new-year-christmas-brings-3-day-bank-closure-2-more-holidays-in-select-states-next-week-in-december-11798158782433.html",
-      "summary": "Bank holiday today: With the New Year approaching, SBI, HDFC Bank, ICICI Bank and other banks across India will remain closed for three days from 25 December due to Christmas and t",
-      "source": "Livemint",
-      "section": "Money",
-      "published": "2026-12-25T01:53+00:00"
     },
     {
       "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
@@ -136,14 +192,6 @@
       "source": "RBI",
       "section": "Policy",
       "published": "2026-12-24T18:45+00:00"
-    },
-    {
-      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
-      "summary": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh shar",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-24T18:44+00:00"
     },
     {
       "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
@@ -168,14 +216,6 @@
       "source": "Business Standard",
       "section": "Markets",
       "published": "2026-12-24T18:17+00:00"
-    },
-    {
-      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "summary": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted invest",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-24T18:10+00:00"
     },
     {
       "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
@@ -210,14 +250,6 @@
       "published": "2026-12-24T15:25+00:00"
     },
     {
-      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
-      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to c",
-      "source": "Economic Times",
-      "section": "Markets",
-      "published": "2026-12-24T15:08+00:00"
-    },
-    {
       "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
       "link": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
       "summary": "Yes Bank shares outperformed a weak broader market after Japan's Sumitomo Mitsui Financial Group indicated it was open to raising its current 25 per cent stake in the lender.",
@@ -234,30 +266,6 @@
       "published": "2026-12-24T14:15+00:00"
     },
     {
-      "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
-      "link": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html",
-      "summary": "The proposal seeks to extend automated trading window closures beyond quarterly results, with a phased rollout covering listed companies from April 2027",
-      "source": "Business Standard",
-      "section": "Markets",
-      "published": "2026-12-24T13:36+00:00"
-    },
-    {
-      "title": "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
-      "link": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html",
-      "summary": "The shares opened at Rs 509 against the IPO price of Rs 425 and closed at Rs 503.8, while HDFC Securities initiated coverage with a 'Buy' rating",
-      "source": "Business Standard",
-      "section": "Markets",
-      "published": "2026-12-24T13:00+00:00"
-    },
-    {
-      "title": "Govt invites applications for technical member post at SAT in Mumbai",
-      "link": "https://www.business-standard.com/markets/news/govt-invites-applications-for-technical-member-post-at-sat-in-mumbai-126122400861_1.html",
-      "summary": "Applicants must have 25 years of financial sector experience or have served as an Additional Secretary; the appointment will be for five years or until 67 years of age",
-      "source": "Business Standard",
-      "section": "Markets",
-      "published": "2026-12-24T12:10+00:00"
-    },
-    {
       "title": "Bitcoin's slide: Should investors hold, buy more or stay away now?",
       "link": "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
       "summary": "Stick to your planned allocation, stagger purchases and avoid selling merely to save tax",
@@ -272,22 +280,6 @@
       "source": "Economic Times",
       "section": "Economy",
       "published": "2026-12-24T10:11+00:00"
-    },
-    {
-      "title": "Result of Underwriting Auction conducted on December 24, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-      "summary": "In the underwriting auction conducted on December 24, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set",
-      "source": "RBI",
-      "section": "Policy",
-      "published": "2026-12-24T10:00+00:00"
-    },
-    {
-      "title": "India's exports to FTA partners surge nearly 89% over nine years: Commerce Ministry",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-nearly-89-over-nine-years-commerce-ministry/articleshow/136977309.cms",
-      "summary": "India’s exports to free trade agreement (FTA) partner countries rose 15.7% year-on-year to $123.1 billion in April-September FY27, according to the Commerce Ministry’s year-end rev",
-      "source": "Economic Times",
-      "section": "Economy",
-      "published": "2026-12-23T09:36+00:00"
     }
   ]
 }
