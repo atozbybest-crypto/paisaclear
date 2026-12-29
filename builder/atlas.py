@@ -54,6 +54,12 @@ def page() -> str:
       <strong>409 products on this site</strong> against your answers and shows what fits, with the reason for
       each — then tells you what to check before you act.
     </p>
+    <p class="atlas-fence">
+      <strong>Educational screening only — not investment advice.</strong> Paisa Atlas matches the answers
+      you choose to the published terms of products on this site. It does not know your full circumstances,
+      does not recommend or rank a product for you, and earns no commission. Check the terms with the
+      provider before acting.
+    </p>
     <p class="pro-note" id="pro-note" hidden>
       PRO is not active yet — everything on this page is free.
     </p>

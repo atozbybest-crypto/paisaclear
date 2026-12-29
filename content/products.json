@@ -15273,11 +15273,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": 12.53,
-      "threeYear": 34.4,
-      "fiveYear": 22.14,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": 15.19,
+      "threeYear": 31.28,
+      "fiveYear": 23.78,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -15345,11 +15345,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -3.02,
-      "threeYear": 10.14,
-      "fiveYear": 6.75,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": -4.9,
+      "threeYear": 6.37,
+      "fiveYear": 7.79,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -15561,11 +15561,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": 19.06,
-      "threeYear": 22.67,
+      "oneYear": 31.91,
+      "threeYear": 23.77,
       "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -15707,11 +15707,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -3.37,
-      "threeYear": 9.05,
+      "oneYear": -4.0,
+      "threeYear": 4.12,
       "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -15853,11 +15853,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": 0.35,
-      "threeYear": 11.89,
+      "oneYear": -0.11,
+      "threeYear": 8.26,
       "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -16073,11 +16073,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": 1.56,
-      "threeYear": 15.69,
-      "fiveYear": 12.59,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": -0.4,
+      "threeYear": 11.08,
+      "fiveYear": 13.94,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -16219,11 +16219,11 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -6.15,
-      "threeYear": 18.09,
-      "fiveYear": 5.95,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": -7.76,
+      "threeYear": 18.61,
+      "fiveYear": 6.56,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -16439,10 +16439,10 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -11.79,
-      "threeYear": 6.63,
-      "fiveYear": 5.72,
-      "asOf": "2026-10-23",
+      "oneYear": -2.34,
+      "threeYear": 6.94,
+      "fiveYear": 9.46,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -16735,10 +16735,10 @@
     "riskBand": "very-high",
     "riskRank": 5,
     "returns": {
-      "oneYear": -6.16,
-      "threeYear": 8.54,
-      "fiveYear": 6.74,
-      "asOf": "2026-10-23",
+      "oneYear": 6.83,
+      "threeYear": 10.44,
+      "fiveYear": 13.21,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -16809,11 +16809,11 @@
     "riskBand": "very-high",
     "riskRank": 5,
     "returns": {
-      "oneYear": -11.67,
-      "threeYear": 3.19,
-      "fiveYear": -0.84,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": -17.78,
+      "threeYear": -2.23,
+      "fiveYear": -1.81,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -16881,10 +16881,10 @@
     "riskBand": "very-high",
     "riskRank": 5,
     "returns": {
-      "oneYear": -14.25,
-      "threeYear": 8.97,
-      "fiveYear": 9.33,
-      "asOf": "2026-10-23",
+      "oneYear": -0.62,
+      "threeYear": 9.95,
+      "fiveYear": 12.72,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -17298,10 +17298,10 @@
     "bucket": "conservative",
     "bucketLabel": "Conservative",
     "returns": {
-      "oneYear": 13.63,
-      "threeYear": 31.42,
-      "fiveYear": 23.08,
-      "asOf": "2026-10-23",
+      "oneYear": -8.49,
+      "threeYear": 24.92,
+      "fiveYear": 20.17,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     }
   },
@@ -17370,10 +17370,10 @@
     "bucket": "aggressive",
     "bucketLabel": "Aggressive",
     "returns": {
-      "oneYear": -11.8,
-      "threeYear": 6.56,
-      "fiveYear": 5.67,
-      "asOf": "2026-10-23",
+      "oneYear": -2.4,
+      "threeYear": 6.88,
+      "fiveYear": 9.41,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     }
   },
@@ -17464,10 +17464,10 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -12.64,
-      "threeYear": 5.39,
-      "fiveYear": 4.96,
-      "asOf": "2026-10-23",
+      "oneYear": -2.89,
+      "threeYear": 6.05,
+      "fiveYear": 8.78,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -17538,10 +17538,10 @@
     "riskBand": "high",
     "riskRank": 4,
     "returns": {
-      "oneYear": -11.78,
-      "threeYear": 6.63,
-      "fiveYear": 5.71,
-      "asOf": "2026-10-23",
+      "oneYear": -2.35,
+      "threeYear": 6.94,
+      "fiveYear": 9.46,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -17612,11 +17612,11 @@
     "riskBand": "very-high",
     "riskRank": 5,
     "returns": {
-      "oneYear": 4.99,
-      "threeYear": 12.31,
-      "fiveYear": 10.25,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": 6.87,
+      "threeYear": 10.52,
+      "fiveYear": 13.31,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -17684,11 +17684,11 @@
     "riskBand": "moderate",
     "riskRank": 3,
     "returns": {
-      "oneYear": 6.79,
-      "threeYear": 33.41,
+      "oneYear": -32.63,
+      "threeYear": 23.52,
       "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Exchange-traded fund. Figures shown are computed from its own NAV history; the traded price can differ from NAV.",
@@ -20594,10 +20594,10 @@
     "riskBand": "low-to-moderate",
     "riskRank": 2,
     "returns": {
-      "oneYear": 3.09,
-      "threeYear": 6.76,
-      "fiveYear": 6.15,
-      "asOf": "2026-10-23",
+      "oneYear": 3.73,
+      "threeYear": 6.66,
+      "fiveYear": 6.33,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -21482,10 +21482,10 @@
     "riskBand": "low",
     "riskRank": 1,
     "returns": {
-      "oneYear": 6.4,
-      "threeYear": 6.88,
-      "fiveYear": 6.38,
-      "asOf": "2026-10-23",
+      "oneYear": 6.62,
+      "threeYear": 6.87,
+      "fiveYear": 6.52,
+      "asOf": "2026-12-27",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -21557,10 +21557,10 @@
     "riskBand": "high",
     "riskRank": 5,
     "returns": {
-      "oneYear": -11.9,
-      "threeYear": 6.46,
-      "fiveYear": 5.59,
-      "asOf": "2026-10-23",
+      "oneYear": -2.46,
+      "threeYear": 6.78,
+      "fiveYear": 9.35,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -21780,11 +21780,11 @@
     "riskBand": "high",
     "riskRank": 5,
     "returns": {
-      "oneYear": 13.49,
-      "threeYear": 17.79,
+      "oneYear": 9.47,
+      "threeYear": 14.1,
       "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Multi Cap fund, direct plan. The figures shown are computed from its own NAV history, not quoted from a factsheet.",
@@ -21926,10 +21926,10 @@
     "riskBand": "moderate",
     "riskRank": 3,
     "returns": {
-      "oneYear": 1.89,
-      "threeYear": 7.21,
-      "fiveYear": 5.49,
-      "asOf": "2026-10-23",
+      "oneYear": 3.88,
+      "threeYear": 7.19,
+      "fiveYear": 5.96,
+      "asOf": "2026-12-24",
       "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
@@ -31429,11 +31429,11 @@
     "riskBand": "low-to-moderate",
     "riskRank": 2,
     "returns": {
-      "oneYear": 6.37,
+      "oneYear": 6.44,
       "threeYear": 6.87,
-      "fiveYear": 6.3,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "fiveYear": 6.36,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Ultra Short Duration fund, direct plan. The figures shown are computed from its own NAV history, not quoted from a factsheet.",
@@ -31864,11 +31864,11 @@
     "riskBand": "moderately-high",
     "riskRank": 4,
     "returns": {
-      "oneYear": 2.47,
-      "threeYear": 9.76,
-      "fiveYear": 8.47,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": 1.83,
+      "threeYear": 7.28,
+      "fiveYear": 9.5,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Aggressive Hybrid fund, direct plan. The figures shown are computed from its own NAV history, not quoted from a factsheet.",
@@ -31936,11 +31936,11 @@
     "riskBand": "high",
     "riskRank": 5,
     "returns": {
-      "oneYear": -0.84,
-      "threeYear": 7.36,
-      "fiveYear": 7.35,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": -0.91,
+      "threeYear": 4.22,
+      "fiveYear": 8.87,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Flexi Cap fund, direct plan. The figures shown are computed from its own NAV history, not quoted from a factsheet.",
@@ -32082,11 +32082,11 @@
     "riskBand": "high",
     "riskRank": 5,
     "returns": {
-      "oneYear": 2.36,
-      "threeYear": 13.55,
-      "fiveYear": null,
-      "asOf": "2026-11-13",
-      "basis": "CAGR computed from AMFI NAV"
+      "oneYear": 1.72,
+      "threeYear": 9.94,
+      "fiveYear": 13.75,
+      "asOf": "2026-12-24",
+      "basis": "CAGR from AMFI NAV, adjusted for unit splits"
     },
     "demo": false,
     "oneLiner": "Multi Cap fund, direct plan. The figures shown are computed from its own NAV history, not quoted from a factsheet.",

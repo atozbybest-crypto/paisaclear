@@ -192,8 +192,8 @@ def privacy(ctx: dict) -> str:
       </p>
 
       <p class="privacy-foot">
-        Questions about any of this can go through the <a href="feedback.html">feedback form</a>.
-        That is the only contact route, and it is deliberately the only one.
+        Questions about any of this can go through the <a href="feedback.html">feedback form</a>, or by email
+        to <a href="mailto:atozbybest@gmail.com">atozbybest@gmail.com</a>.
       </p>
     </div>
   </div>

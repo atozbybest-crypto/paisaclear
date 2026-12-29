@@ -975,6 +975,8 @@ def feedback(ctx: dict) -> str:
       Wrong rate, a product we've missed, a page that doesn't work — this is the fastest way to get it fixed.
       Corrections are checked against the source before anything changes.
     </p>
+    <p class="page-meta">Prefer email? Write to
+      <a href="mailto:atozbybest@gmail.com">atozbybest@gmail.com</a>.</p>
   </div>
 </section>
 
