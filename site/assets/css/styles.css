@@ -3069,3 +3069,7 @@ button, input, select { font: inherit; color: inherit; }
 .brief-lines { margin: 0; padding-left: 18px; font-size: .86rem; line-height: 1.6; }
 .brief-lines li { margin-bottom: 5px; }
 .brief-note { margin: 10px 0 0; font-size: .72rem; color: var(--ink-3); }
+
+/* product byline */
+.product-byline { font-size: .76rem; color: var(--ink-3); margin: 8px 0 0; }
+.product-byline a { color: var(--ink-2); text-decoration: underline; }

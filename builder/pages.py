@@ -608,6 +608,8 @@ def product_page(ctx: dict, product: dict) -> str:
         <h1>{esc(product["name"])}</h1>
         <p class="product-provider">{esc(product["provider"])} · {esc(category["name"])}</p>
         <p class="product-oneliner">{esc(product["oneLiner"])}</p>
+        <p class="product-byline">Written and maintained by <a href="../about-editor.html">Gowtham</a>, editor ·
+          <a href="../how-we-work.html">how this page is made</a></p>
         {explain_block}
       </div>
     </div>
