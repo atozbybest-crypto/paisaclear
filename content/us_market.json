@@ -1,142 +1,142 @@
 {
-  "fetchedAt": "2026-12-31T06:00+00:00",
+  "fetchedAt": "2026-12-31T17:01+00:00",
   "indices": [
     {
       "ticker": "GSPC",
       "label": "S&P 500",
-      "price": 7331.44,
-      "asOf": "2026-12-30",
-      "day": -0.84,
-      "month": -0.18,
-      "year": 6.31
+      "price": 7245.13,
+      "asOf": "2026-12-31",
+      "day": -1.18,
+      "month": -2.15,
+      "year": 5.84
     },
     {
       "ticker": "IXIC",
       "label": "Nasdaq Composite",
-      "price": 24729.82,
-      "asOf": "2026-12-30",
-      "day": -0.83,
-      "month": 1.02,
-      "year": 5.6
+      "price": 24379.87,
+      "asOf": "2026-12-31",
+      "day": -1.42,
+      "month": -1.69,
+      "year": 4.9
     },
     {
       "ticker": "DJI",
       "label": "Dow Jones Industrial Average",
-      "price": 49962.51,
-      "asOf": "2026-12-30",
-      "day": -0.98,
-      "month": -1.69,
-      "year": 3.3
+      "price": 49412.51,
+      "asOf": "2026-12-31",
+      "day": -1.1,
+      "month": -2.99,
+      "year": 2.81
     }
   ],
   "etfs": [
     {
       "ticker": "SPY",
       "label": "SPDR S&P 500 ETF",
-      "price": 729.61,
-      "asOf": "2026-12-30",
-      "day": -0.9,
-      "month": -0.45,
-      "year": 6.2
+      "price": 721.38,
+      "asOf": "2026-12-31",
+      "day": -1.13,
+      "month": -2.39,
+      "year": 5.79
     },
     {
       "ticker": "QQQ",
       "label": "Invesco QQQ Trust",
-      "price": 669.63,
-      "asOf": "2026-12-30",
-      "day": -0.75,
-      "month": 1.74,
-      "year": 8.1
+      "price": 659.7,
+      "asOf": "2026-12-31",
+      "day": -1.48,
+      "month": -1.54,
+      "year": 7.39
     },
     {
       "ticker": "VOO",
       "label": "Vanguard S&P 500 ETF",
-      "price": 670.86,
-      "asOf": "2026-12-30",
-      "day": -0.89,
-      "month": -0.29,
-      "year": 6.2
+      "price": 663.29,
+      "asOf": "2026-12-31",
+      "day": -1.13,
+      "month": -2.36,
+      "year": 5.77
     },
     {
       "ticker": "IVV",
       "label": "iShares Core S&P 500 ETF",
-      "price": 732.42,
-      "asOf": "2026-12-30",
-      "day": -0.88,
-      "month": -0.38,
-      "year": 6.16
+      "price": 724.17,
+      "asOf": "2026-12-31",
+      "day": -1.13,
+      "month": -2.45,
+      "year": 5.73
     },
     {
       "ticker": "VTI",
       "label": "Vanguard Total Stock Market ETF",
-      "price": 359.52,
-      "asOf": "2026-12-30",
-      "day": -0.89,
-      "month": -0.43,
-      "year": 6.41
+      "price": 355.37,
+      "asOf": "2026-12-31",
+      "day": -1.15,
+      "month": -2.48,
+      "year": 6.0
     },
     {
       "ticker": "IWM",
       "label": "iShares Russell 2000 ETF",
-      "price": 262.45,
-      "asOf": "2026-12-30",
-      "day": -1.55,
-      "month": -4.08,
-      "year": 5.81
+      "price": 259.05,
+      "asOf": "2026-12-31",
+      "day": -1.3,
+      "month": -5.98,
+      "year": 5.24
     },
     {
       "ticker": "GLD",
       "label": "SPDR Gold Shares",
-      "price": 322.23,
-      "asOf": "2026-12-30",
-      "day": -0.62,
-      "month": -2.99,
-      "year": -19.22
+      "price": 327.48,
+      "asOf": "2026-12-31",
+      "day": 1.63,
+      "month": -0.95,
+      "year": -17.37
     },
     {
       "ticker": "TLT",
       "label": "iShares 20+ Year Treasury Bond ETF",
-      "price": 79.17,
-      "asOf": "2026-12-30",
-      "day": -0.35,
-      "month": -2.87,
-      "year": -9.89
+      "price": 78.23,
+      "asOf": "2026-12-31",
+      "day": -1.19,
+      "month": -2.07,
+      "year": -10.25
     },
     {
       "ticker": "BND",
       "label": "Vanguard Total Bond Market ETF",
-      "price": 70.65,
-      "asOf": "2026-12-30",
-      "day": -0.01,
-      "month": -1.01,
-      "year": -4.87
+      "price": 70.21,
+      "asOf": "2026-12-31",
+      "day": -0.62,
+      "month": -0.65,
+      "year": -5.21
     },
     {
       "ticker": "VEA",
       "label": "Vanguard FTSE Developed Markets ETF",
-      "price": 65.62,
-      "asOf": "2026-12-30",
-      "day": -0.58,
-      "month": -2.1,
-      "year": 4.51
+      "price": 65.23,
+      "asOf": "2026-12-31",
+      "day": -0.59,
+      "month": -3.52,
+      "year": 4.42
     },
     {
       "ticker": "VWO",
       "label": "Vanguard FTSE Emerging Markets ETF",
-      "price": 51.96,
-      "asOf": "2026-12-30",
-      "day": -0.52,
-      "month": -5.6,
-      "year": -3.44
+      "price": 52.08,
+      "asOf": "2026-12-31",
+      "day": 0.24,
+      "month": -6.07,
+      "year": -3.12
     },
     {
       "ticker": "SCHD",
       "label": "Schwab US Dividend Equity ETF",
-      "price": 34.71,
-      "asOf": "2026-12-30",
-      "day": -0.74,
-      "month": -2.06,
-      "year": 25.62
+      "price": 34.46,
+      "asOf": "2026-12-31",
+      "day": -0.72,
+      "month": -2.46,
+      "year": 25.63
     }
   ],
   "funds": [
@@ -144,7 +144,7 @@
       "ticker": "VFIAX",
       "label": "Vanguard 500 Index Fund Admiral",
       "price": 676.33,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "day": -0.84,
       "month": -0.37,
       "year": 6.26
@@ -153,7 +153,7 @@
       "ticker": "VTSAX",
       "label": "Vanguard Total Stock Market Index Fund",
       "price": 175.1,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "day": -0.84,
       "month": -0.45,
       "year": 6.48
@@ -162,7 +162,7 @@
       "ticker": "FXAIX",
       "label": "Fidelity 500 Index Fund",
       "price": 254.57,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "day": -0.84,
       "month": -0.4,
       "year": 6.31
@@ -171,7 +171,7 @@
       "ticker": "VBTLX",
       "label": "Vanguard Total Bond Market Index Fund",
       "price": 9.31,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "day": 0.0,
       "month": -0.75,
       "year": -4.9
